@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 12:55 UTC",
+  "generated_at": "2026-11-30 14:53 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -9,7 +9,7 @@
         {
           "full_name": "Marvisak/VIctory",
           "html_url": "https://github.com/Marvisak/VIctory",
-          "stargazers_count": 14268,
+          "stargazers_count": 14540,
           "language": "Rust",
           "description": "An attempt at running GTA VI on PC",
           "created_at": "2026-11-23T21:47:25Z",
@@ -18,7 +18,7 @@
         {
           "full_name": "trustno1-coder/VIctory-NVIDIA",
           "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-          "stargazers_count": 8089,
+          "stargazers_count": 10388,
           "language": "Rust",
           "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
           "created_at": "2026-11-25T23:35:29Z",
@@ -32,28 +32,40 @@
           ]
         },
         {
-          "full_name": "ProjectLeonida/mandy",
-          "html_url": "https://github.com/ProjectLeonida/mandy",
-          "stargazers_count": 3425,
-          "language": "Python",
-          "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-          "created_at": "2026-11-23T23:54:39Z",
-          "topics": []
-        },
-        {
-          "full_name": "fxceless/victory-fork",
-          "html_url": "https://github.com/fxceless/victory-fork",
-          "stargazers_count": 3394,
-          "language": "Rust",
-          "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-          "created_at": "2026-11-24T18:02:37Z",
-          "topics": []
+          "full_name": "nexu-io/opengame",
+          "html_url": "https://github.com/nexu-io/opengame",
+          "stargazers_count": 4008,
+          "language": "TypeScript",
+          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+          "created_at": "2026-11-25T10:35:45Z",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-game-generator",
+            "claude-code",
+            "codex",
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "game-development",
+            "game-engine",
+            "indie-game",
+            "local-first",
+            "mcp",
+            "mini-games",
+            "playable-ads",
+            "threejs",
+            "unity",
+            "unreal-engine",
+            "vibe-coding",
+            "wechat-minigame"
+          ]
         },
         {
           "full_name": "alesha-pro/llm.asm",
           "html_url": "https://github.com/alesha-pro/llm.asm",
-          "stargazers_count": 3385,
-          "language": "Assembly",
+          "stargazers_count": 4003,
+          "language": "Python",
           "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
           "created_at": "2026-11-25T07:28:51Z",
           "topics": [
@@ -70,48 +82,60 @@
           ]
         },
         {
-          "full_name": "nexu-io/opengame",
-          "html_url": "https://github.com/nexu-io/opengame",
-          "stargazers_count": 3225,
-          "language": "TypeScript",
-          "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-          "created_at": "2026-11-25T10:35:45Z",
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "ai-game-generator",
-            "claude-code",
-            "codex",
-            "deepseek",
-            "deepseek-harness",
-            "dsh",
-            "dsh-plugin",
-            "game-development",
-            "game-engine",
-            "indie-game",
-            "local-first",
-            "mcp",
-            "mini-games",
-            "threejs",
-            "unity",
-            "unreal-engine",
-            "vibe-coding",
-            "wechat-minigame"
-          ]
-        },
-        {
           "full_name": "Reukix/Reloc",
           "html_url": "https://github.com/Reukix/Reloc",
-          "stargazers_count": 2986,
+          "stargazers_count": 3895,
           "language": "Swift",
           "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
           "created_at": "2026-11-25T17:29:48Z",
           "topics": []
         },
         {
+          "full_name": "ProjectLeonida/mandy",
+          "html_url": "https://github.com/ProjectLeonida/mandy",
+          "stargazers_count": 3675,
+          "language": "Python",
+          "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+          "created_at": "2026-11-23T23:54:39Z",
+          "topics": []
+        },
+        {
+          "full_name": "fxceless/victory-fork",
+          "html_url": "https://github.com/fxceless/victory-fork",
+          "stargazers_count": 3398,
+          "language": "Rust",
+          "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+          "created_at": "2026-11-24T18:02:37Z",
+          "topics": []
+        },
+        {
+          "full_name": "gary23w/f-ck_data_brokers",
+          "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+          "stargazers_count": 2971,
+          "language": "Python",
+          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "created_at": "2026-11-26T17:53:07Z",
+          "topics": [
+            "ccpa",
+            "cli",
+            "data-brokers",
+            "data-deletion",
+            "gdpr",
+            "lgpd",
+            "mcp",
+            "mcp-server",
+            "opt-out",
+            "personal-data",
+            "pipeda",
+            "privacy",
+            "privacy-tools",
+            "python"
+          ]
+        },
+        {
           "full_name": "DeadInternetStudios/100x-engineer-skill",
           "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-          "stargazers_count": 2120,
+          "stargazers_count": 2698,
           "language": "JavaScript",
           "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
           "created_at": "2026-11-23T11:06:07Z",
@@ -125,27 +149,29 @@
           ]
         },
         {
-          "full_name": "os6/nospeaker",
-          "html_url": "https://github.com/os6/nospeaker",
-          "stargazers_count": 2035,
-          "language": "Swift",
-          "description": "make your macbook's trackpad talk using its haptic motor",
-          "created_at": "2026-11-22T12:05:54Z",
+          "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+          "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+          "stargazers_count": 1931,
+          "language": "C#",
+          "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+          "created_at": "2026-11-27T15:24:42Z",
           "topics": [
-            "haptics",
-            "macos",
-            "swift",
-            "trackpad"
+            "acrylic",
+            "backdrop",
+            "customization",
+            "desktop",
+            "desktop-app",
+            "dotnet",
+            "fluent-design",
+            "mica",
+            "transparency",
+            "win32",
+            "windows",
+            "windows-11",
+            "windows-customization",
+            "winui",
+            "xaml-islands"
           ]
-        },
-        {
-          "full_name": "crhywun/g1-acq",
-          "html_url": "https://github.com/crhywun/g1-acq",
-          "stargazers_count": 1884,
-          "language": "JavaScript",
-          "description": null,
-          "created_at": "2026-11-22T10:53:17Z",
-          "topics": []
         }
       ]
     },
@@ -153,18 +179,62 @@
       "title": "Python",
       "repos": [
         {
+          "full_name": "alesha-pro/llm.asm",
+          "html_url": "https://github.com/alesha-pro/llm.asm",
+          "stargazers_count": 4003,
+          "language": "Python",
+          "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+          "created_at": "2026-11-25T07:28:51Z",
+          "topics": [
+            "assembly",
+            "avx2",
+            "bare-metal",
+            "llm",
+            "machine-learning",
+            "nasm",
+            "osdev",
+            "qwen",
+            "transformer",
+            "x86-64"
+          ]
+        },
+        {
           "full_name": "ProjectLeonida/mandy",
           "html_url": "https://github.com/ProjectLeonida/mandy",
-          "stargazers_count": 3425,
+          "stargazers_count": 3675,
           "language": "Python",
           "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
           "created_at": "2026-11-23T23:54:39Z",
           "topics": []
         },
         {
+          "full_name": "gary23w/f-ck_data_brokers",
+          "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+          "stargazers_count": 2971,
+          "language": "Python",
+          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "created_at": "2026-11-26T17:53:07Z",
+          "topics": [
+            "ccpa",
+            "cli",
+            "data-brokers",
+            "data-deletion",
+            "gdpr",
+            "lgpd",
+            "mcp",
+            "mcp-server",
+            "opt-out",
+            "personal-data",
+            "pipeda",
+            "privacy",
+            "privacy-tools",
+            "python"
+          ]
+        },
+        {
           "full_name": "quartzdev666/windows-pdf-editor",
           "html_url": "https://github.com/quartzdev666/windows-pdf-editor",
-          "stargazers_count": 1773,
+          "stargazers_count": 1896,
           "language": "Python",
           "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
           "created_at": "2026-11-27T15:09:07Z",
@@ -188,46 +258,26 @@
           ]
         },
         {
-          "full_name": "gary23w/f-ck_data_brokers",
-          "html_url": "https://github.com/gary23w/f-ck_data_brokers",
-          "stargazers_count": 1549,
+          "full_name": "oatraven/pro-tools-audio-x64",
+          "html_url": "https://github.com/oatraven/pro-tools-audio-x64",
+          "stargazers_count": 787,
           "language": "Python",
-          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-          "created_at": "2026-11-26T17:53:07Z",
+          "description": "Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).",
+          "created_at": "2026-11-30T07:12:27Z",
           "topics": [
-            "ccpa",
-            "cli",
-            "data-brokers",
-            "data-deletion",
-            "gdpr",
-            "lgpd",
-            "mcp",
-            "mcp-server",
-            "opt-out",
-            "personal-data",
-            "pipeda",
-            "privacy",
-            "privacy-tools",
-            "python"
+            "pro",
+            "pro-tools",
+            "pro-tools-2026",
+            "pro-tools-audio-suite",
+            "pro-tools-audio-x64",
+            "pro-tools-full",
+            "pro-tools-portable",
+            "pro-tools-pro",
+            "pro-tools-setup",
+            "pro-tools-vst3",
+            "pro-tools-windows",
+            "pro-tools-windows-download"
           ]
-        },
-        {
-          "full_name": "eelbaz/Recursive-Self-Improving-Loopers",
-          "html_url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
-          "stargazers_count": 590,
-          "language": "Python",
-          "description": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
-          "created_at": "2026-11-25T20:14:03Z",
-          "topics": []
-        },
-        {
-          "full_name": "stellarr-studio/kelvaroq",
-          "html_url": "https://github.com/stellarr-studio/kelvaroq",
-          "stargazers_count": 588,
-          "language": "Python",
-          "description": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
-          "created_at": "2026-11-24T22:58:04Z",
-          "topics": []
         }
       ]
     },
@@ -237,9 +287,9 @@
         {
           "full_name": "nexu-io/opengame",
           "html_url": "https://github.com/nexu-io/opengame",
-          "stargazers_count": 3225,
+          "stargazers_count": 4008,
           "language": "TypeScript",
-          "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
           "created_at": "2026-11-25T10:35:45Z",
           "topics": [
             "agent-skills",
@@ -250,13 +300,13 @@
             "deepseek",
             "deepseek-harness",
             "dsh",
-            "dsh-plugin",
             "game-development",
             "game-engine",
             "indie-game",
             "local-first",
             "mcp",
             "mini-games",
+            "playable-ads",
             "threejs",
             "unity",
             "unreal-engine",
@@ -267,7 +317,7 @@
         {
           "full_name": "Basil0879/steam-game-idler",
           "html_url": "https://github.com/Basil0879/steam-game-idler",
-          "stargazers_count": 1223,
+          "stargazers_count": 1425,
           "language": "TypeScript",
           "description": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
           "created_at": "2026-11-23T21:19:48Z",
@@ -297,7 +347,7 @@
         {
           "full_name": "linjiejim/ohmwork",
           "html_url": "https://github.com/linjiejim/ohmwork",
-          "stargazers_count": 710,
+          "stargazers_count": 1033,
           "language": "TypeScript",
           "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
           "created_at": "2026-11-24T05:08:10Z",
@@ -311,43 +361,48 @@
           ]
         },
         {
-          "full_name": "xuliang2024/video-watermark-remover",
-          "html_url": "https://github.com/xuliang2024/video-watermark-remover",
-          "stargazers_count": 371,
+          "full_name": "egretprairie62787/solana-bot-cli",
+          "html_url": "https://github.com/egretprairie62787/solana-bot-cli",
+          "stargazers_count": 707,
           "language": "TypeScript",
-          "description": "AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing. | 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海",
-          "created_at": "2026-11-24T22:48:47Z",
+          "description": "Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4.5).",
+          "created_at": "2026-11-30T04:27:26Z",
           "topics": [
-            "ai-watermark-remover",
-            "hardsub",
-            "inpainting",
-            "logo-remover",
-            "remove-watermark-from-video",
-            "short-drama",
-            "sora-watermark-remover",
-            "subtitle-removal",
-            "subtitle-remover",
-            "tiktok-watermark-remover",
-            "video-dubbing",
-            "video-inpainting",
-            "video-localization",
-            "video-subtitle-remover",
-            "video-translation",
-            "video-watermark-remover",
-            "voice-cloning",
-            "watermark",
-            "watermark-removal",
-            "watermark-remover"
+            "pumpfun",
+            "sniper-bot",
+            "solana",
+            "solana-2026",
+            "solana-bot",
+            "solana-bot-cli",
+            "solana-github",
+            "solana-portable",
+            "solana-pro",
+            "solana-sniper-bot",
+            "solana-trading-bot",
+            "solana-windows"
           ]
         },
         {
-          "full_name": "mattpocock/cookout",
-          "html_url": "https://github.com/mattpocock/cookout",
-          "stargazers_count": 370,
+          "full_name": "douglas3554/uniswap-v4-mev-bot",
+          "html_url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+          "stargazers_count": 696,
           "language": "TypeScript",
-          "description": null,
-          "created_at": "2026-11-22T12:20:23Z",
-          "topics": []
+          "description": "Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v1.5.8).",
+          "created_at": "2026-11-30T04:20:36Z",
+          "topics": [
+            "solana-trading-bot",
+            "uniswap",
+            "uniswap-v4",
+            "uniswap-v4-2026",
+            "uniswap-v4-mev",
+            "uniswap-v4-mev-bot",
+            "uniswap-v4-mev-bot-github",
+            "uniswap-v4-mev-sniper-bot",
+            "uniswap-v4-portable",
+            "uniswap-v4-windows",
+            "uniswapv4mev-bot",
+            "uniswapv4mevbot"
+          ]
         }
       ]
     },
@@ -357,7 +412,7 @@
         {
           "full_name": "DeadInternetStudios/100x-engineer-skill",
           "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-          "stargazers_count": 2120,
+          "stargazers_count": 2698,
           "language": "JavaScript",
           "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
           "created_at": "2026-11-23T11:06:07Z",
@@ -371,18 +426,9 @@
           ]
         },
         {
-          "full_name": "crhywun/g1-acq",
-          "html_url": "https://github.com/crhywun/g1-acq",
-          "stargazers_count": 1884,
-          "language": "JavaScript",
-          "description": null,
-          "created_at": "2026-11-22T10:53:17Z",
-          "topics": []
-        },
-        {
           "full_name": "Moh4696/inkworks-skill",
           "html_url": "https://github.com/Moh4696/inkworks-skill",
-          "stargazers_count": 602,
+          "stargazers_count": 679,
           "language": "JavaScript",
           "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
           "created_at": "2026-11-25T09:26:33Z",
@@ -398,7 +444,7 @@
         {
           "full_name": "erkamyaman/rea-games",
           "html_url": "https://github.com/erkamyaman/rea-games",
-          "stargazers_count": 506,
+          "stargazers_count": 578,
           "language": "JavaScript",
           "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
           "created_at": "2026-11-25T06:44:20Z",
@@ -428,11 +474,31 @@
         {
           "full_name": "Fanch-hui/agy-lab",
           "html_url": "https://github.com/Fanch-hui/agy-lab",
-          "stargazers_count": 420,
+          "stargazers_count": 508,
           "language": "JavaScript",
           "description": "Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
           "created_at": "2026-11-26T08:04:30Z",
           "topics": []
+        },
+        {
+          "full_name": "mocasus/unprompted",
+          "html_url": "https://github.com/mocasus/unprompted",
+          "stargazers_count": 462,
+          "language": "JavaScript",
+          "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+          "created_at": "2026-11-29T15:09:21Z",
+          "topics": [
+            "agent-skills",
+            "anti-slop",
+            "antigravity",
+            "claude-code",
+            "cursor-rules",
+            "design-tokens",
+            "hermes-agent",
+            "openclaw",
+            "ui-design",
+            "web-design"
+          ]
         }
       ]
     },
@@ -442,7 +508,7 @@
         {
           "full_name": "Marvisak/VIctory",
           "html_url": "https://github.com/Marvisak/VIctory",
-          "stargazers_count": 14268,
+          "stargazers_count": 14540,
           "language": "Rust",
           "description": "An attempt at running GTA VI on PC",
           "created_at": "2026-11-23T21:47:25Z",
@@ -451,7 +517,7 @@
         {
           "full_name": "trustno1-coder/VIctory-NVIDIA",
           "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-          "stargazers_count": 8089,
+          "stargazers_count": 10389,
           "language": "Rust",
           "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
           "created_at": "2026-11-25T23:35:29Z",
@@ -467,35 +533,16 @@
         {
           "full_name": "fxceless/victory-fork",
           "html_url": "https://github.com/fxceless/victory-fork",
-          "stargazers_count": 3394,
+          "stargazers_count": 3398,
           "language": "Rust",
           "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
           "created_at": "2026-11-24T18:02:37Z",
           "topics": []
         },
         {
-          "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-          "html_url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-          "stargazers_count": 1842,
-          "language": "Rust",
-          "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-          "created_at": "2026-11-22T18:50:17Z",
-          "topics": [
-            "dearrow",
-            "desktop-app",
-            "gpui",
-            "mpv",
-            "rust",
-            "sponsorblock",
-            "windows",
-            "youtube",
-            "youtube-client"
-          ]
-        },
-        {
           "full_name": "ZigZagBoi1/ScarlettPort",
           "html_url": "https://github.com/ZigZagBoi1/ScarlettPort",
-          "stargazers_count": 1657,
+          "stargazers_count": 1793,
           "language": "Rust",
           "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
           "created_at": "2026-11-24T09:36:26Z",
@@ -518,6 +565,24 @@
             "xbox-series-s",
             "xbox-series-x"
           ]
+        },
+        {
+          "full_name": "sol1560/Captae",
+          "html_url": "https://github.com/sol1560/Captae",
+          "stargazers_count": 1487,
+          "language": "Rust",
+          "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+          "created_at": "2026-11-26T17:28:47Z",
+          "topics": [
+            "browser-extension",
+            "downloader",
+            "mcp",
+            "media-library",
+            "rust",
+            "tauri",
+            "video-downloader",
+            "yt-dlp"
+          ]
         }
       ]
     },
@@ -525,9 +590,29 @@
       "title": "Go",
       "repos": [
         {
+          "full_name": "Nwflower/Reims-Go",
+          "html_url": "https://github.com/Nwflower/Reims-Go",
+          "stargazers_count": 906,
+          "language": "Go",
+          "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+          "created_at": "2026-11-28T10:38:22Z",
+          "topics": [
+            "golang",
+            "gpu-acceleration",
+            "macos",
+            "qemu",
+            "reims-vgpu",
+            "virtual-machine",
+            "vulkan",
+            "wails",
+            "whpx",
+            "windows"
+          ]
+        },
+        {
           "full_name": "agentnativeinc/v2",
           "html_url": "https://github.com/agentnativeinc/v2",
-          "stargazers_count": 421,
+          "stargazers_count": 572,
           "language": "Go",
           "description": "Version control for video projects made with coding agents",
           "created_at": "2026-11-23T20:15:22Z",
@@ -536,7 +621,7 @@
         {
           "full_name": "fzakaria/tabc",
           "html_url": "https://github.com/fzakaria/tabc",
-          "stargazers_count": 294,
+          "stargazers_count": 345,
           "language": "Go",
           "description": "An OCI runtime that runs each container in a browser tab.",
           "created_at": "2026-11-25T23:02:26Z",
@@ -556,7 +641,7 @@
         {
           "full_name": "fzakaria/tabernetes",
           "html_url": "https://github.com/fzakaria/tabernetes",
-          "stargazers_count": 241,
+          "stargazers_count": 295,
           "language": "Go",
           "description": "A Kubernetes cluster whose nodes are browser tabs",
           "created_at": "2026-11-27T00:55:00Z",
@@ -565,7 +650,7 @@
         {
           "full_name": "CodeGeek04/agent-desktop-fleet",
           "html_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-          "stargazers_count": 179,
+          "stargazers_count": 221,
           "language": "Go",
           "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
           "created_at": "2026-11-27T12:19:13Z",
@@ -577,15 +662,6 @@
             "model-context-protocol",
             "sandbox"
           ]
-        },
-        {
-          "full_name": "byJoey/dun",
-          "html_url": "https://github.com/byJoey/dun",
-          "stargazers_count": 173,
-          "language": "Go",
-          "description": "一条命令装好 Reality 偷自己、AnyTLS、CF WS、Hysteria2：sing-box 驱动，自带订阅、分流、防 DNS 泄露和随机伪装站",
-          "created_at": "2026-11-25T17:15:17Z",
-          "topics": []
         }
       ]
     }
@@ -593,10 +669,14 @@
   "topics": [
     {
       "name": "agent-skills",
-      "count": 6
+      "count": 7
     },
     {
       "name": "claude-code",
+      "count": 7
+    },
+    {
+      "name": "mcp",
       "count": 6
     },
     {
@@ -612,12 +692,8 @@
       "count": 5
     },
     {
-      "name": "mcp",
-      "count": 4
-    },
-    {
       "name": "windows",
-      "count": 4
+      "count": 5
     },
     {
       "name": "compatibility-layer",
