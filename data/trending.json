@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 12:54 UTC",
+  "generated_at": "2026-12-06 12:52 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -9,7 +9,7 @@
         {
           "full_name": "wrong-nebula/forma",
           "html_url": "https://github.com/wrong-nebula/forma",
-          "stargazers_count": 8675,
+          "stargazers_count": 10674,
           "language": "Rust",
           "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "created_at": "2026-12-02T18:09:07Z",
@@ -27,109 +27,112 @@
         {
           "full_name": "mxhm11cr/WSM",
           "html_url": "https://github.com/mxhm11cr/WSM",
-          "stargazers_count": 3502,
+          "stargazers_count": 4057,
           "language": "C++",
           "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
           "created_at": "2026-12-02T08:36:55Z",
           "topics": []
         },
         {
-          "full_name": "Nwflower/Reims-Go",
-          "html_url": "https://github.com/Nwflower/Reims-Go",
-          "stargazers_count": 2466,
-          "language": "Go",
-          "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-          "created_at": "2026-11-28T10:38:22Z",
-          "topics": [
-            "golang",
-            "gpu-acceleration",
-            "macos",
-            "qemu",
-            "reims-vgpu",
-            "virtual-machine",
-            "vulkan",
-            "wails",
-            "whpx",
-            "windows"
-          ]
+          "full_name": "gamingwithhomie/larp",
+          "html_url": "https://github.com/gamingwithhomie/larp",
+          "stargazers_count": 3923,
+          "language": "HLSL",
+          "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "created_at": "2026-12-05T11:09:19Z",
+          "topics": []
         },
         {
-          "full_name": "lobomfz/VIctory-xmem",
-          "html_url": "https://github.com/lobomfz/VIctory-xmem",
-          "stargazers_count": 2172,
+          "full_name": "openai/mcpfs",
+          "html_url": "https://github.com/openai/mcpfs",
+          "stargazers_count": 2213,
           "language": "Rust",
-          "description": null,
-          "created_at": "2026-11-28T02:16:43Z",
+          "description": "MCP Filesystem Tools",
+          "created_at": "2026-12-01T22:52:12Z",
           "topics": []
         },
         {
           "full_name": "luka0x12/Lyra",
           "html_url": "https://github.com/luka0x12/Lyra",
-          "stargazers_count": 1575,
+          "stargazers_count": 1684,
           "language": "Python",
           "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
           "created_at": "2026-12-02T20:52:39Z",
           "topics": []
         },
         {
+          "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+          "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+          "stargazers_count": 1379,
+          "language": null,
+          "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+          "created_at": "2026-12-04T15:01:52Z",
+          "topics": [
+            "ai-api",
+            "ai-models",
+            "api-gateway",
+            "artificial-intelligence",
+            "chatbot",
+            "claude",
+            "developer-tools",
+            "free-ai",
+            "free-api",
+            "free-llm",
+            "glm",
+            "gpt",
+            "institute",
+            "institute-of-technology",
+            "llm",
+            "llm-api",
+            "massachusetts-institute-of-technology",
+            "mit",
+            "openai-compatible",
+            "opencode"
+          ]
+        },
+        {
+          "full_name": "okimesem1983/blender-ai-mcp-addon",
+          "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "stargazers_count": 1358,
+          "language": null,
+          "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+          "created_at": "2026-12-04T15:18:15Z",
+          "topics": [
+            "ai-agents",
+            "ai-assistant",
+            "blender",
+            "blender-addon",
+            "blender-ai",
+            "blender-automation",
+            "blender-mcp",
+            "blender-plugin",
+            "blender-scripting",
+            "bpy",
+            "chatgpt",
+            "claude",
+            "gemini",
+            "llm",
+            "mcp",
+            "mcp-for-blender",
+            "mcp-server",
+            "model-context-protocol",
+            "ollama",
+            "opencode"
+          ]
+        },
+        {
           "full_name": "paipiange/uncensored-nsfw-ai-zh",
           "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-          "stargazers_count": 1240,
+          "stargazers_count": 1276,
           "language": "HTML",
           "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
           "created_at": "2026-12-01T11:45:03Z",
           "topics": []
         },
         {
-          "full_name": "Wangdev0/ebti",
-          "html_url": "https://github.com/Wangdev0/ebti",
-          "stargazers_count": 1162,
-          "language": "TypeScript",
-          "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-          "created_at": "2026-11-30T16:12:36Z",
-          "topics": [
-            "blockchain",
-            "cli",
-            "cryptocurrency",
-            "defi",
-            "ethereum",
-            "market-data",
-            "open-source",
-            "solana",
-            "trading",
-            "typescript"
-          ]
-        },
-        {
-          "full_name": "DEEIX-AI/cpui",
-          "html_url": "https://github.com/DEEIX-AI/cpui",
-          "stargazers_count": 1144,
-          "language": "Rust",
-          "description": "Native desktop apps in Rust, rendered on the CPU.",
-          "created_at": "2026-11-28T09:44:59Z",
-          "topics": [
-            "cpui",
-            "framework",
-            "gui",
-            "icons",
-            "immediate-mode",
-            "rust",
-            "ui"
-          ]
-        },
-        {
-          "full_name": "EchoStretch/kstuff-ng",
-          "html_url": "https://github.com/EchoStretch/kstuff-ng",
-          "stargazers_count": 1143,
-          "language": "C",
-          "description": null,
-          "created_at": "2026-11-30T01:52:39Z",
-          "topics": []
-        },
-        {
           "full_name": "Futureppo/fuck_baidunetdisk",
           "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
-          "stargazers_count": 1035,
+          "stargazers_count": 1237,
           "language": "Go",
           "description": "去你妈的限速，百度网盘不限速下载！",
           "created_at": "2026-11-30T11:52:19Z",
@@ -141,6 +144,15 @@
             "baidunetdisk",
             "baidupan"
           ]
+        },
+        {
+          "full_name": "EchoStretch/kstuff-ng",
+          "html_url": "https://github.com/EchoStretch/kstuff-ng",
+          "stargazers_count": 1200,
+          "language": "C",
+          "description": null,
+          "created_at": "2026-11-30T01:52:39Z",
+          "topics": []
         }
       ]
     },
@@ -150,25 +162,16 @@
         {
           "full_name": "luka0x12/Lyra",
           "html_url": "https://github.com/luka0x12/Lyra",
-          "stargazers_count": 1575,
+          "stargazers_count": 1684,
           "language": "Python",
           "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
           "created_at": "2026-12-02T20:52:39Z",
           "topics": []
         },
         {
-          "full_name": "wespreadjam/openaeo",
-          "html_url": "https://github.com/wespreadjam/openaeo",
-          "stargazers_count": 929,
-          "language": "Python",
-          "description": null,
-          "created_at": "2026-11-29T19:24:32Z",
-          "topics": []
-        },
-        {
           "full_name": "seeARMS/keystone",
           "html_url": "https://github.com/seeARMS/keystone",
-          "stargazers_count": 911,
+          "stargazers_count": 1138,
           "language": "Python",
           "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
           "created_at": "2026-12-01T19:40:17Z",
@@ -192,9 +195,18 @@
           ]
         },
         {
+          "full_name": "wespreadjam/openaeo",
+          "html_url": "https://github.com/wespreadjam/openaeo",
+          "stargazers_count": 961,
+          "language": "Python",
+          "description": null,
+          "created_at": "2026-11-29T19:24:32Z",
+          "topics": []
+        },
+        {
           "full_name": "NebuSec/ArtexPot",
           "html_url": "https://github.com/NebuSec/ArtexPot",
-          "stargazers_count": 832,
+          "stargazers_count": 958,
           "language": "Python",
           "description": "Honeypots that hack the hacking agent back",
           "created_at": "2026-11-30T23:33:35Z",
@@ -203,7 +215,7 @@
         {
           "full_name": "RX-003/g1-multiline-research",
           "html_url": "https://github.com/RX-003/g1-multiline-research",
-          "stargazers_count": 800,
+          "stargazers_count": 918,
           "language": "Python",
           "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
           "created_at": "2026-12-03T15:07:52Z",
@@ -237,7 +249,7 @@
         {
           "full_name": "antfu/img-auto-parallax",
           "html_url": "https://github.com/antfu/img-auto-parallax",
-          "stargazers_count": 906,
+          "stargazers_count": 920,
           "language": "TypeScript",
           "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
           "created_at": "2026-11-30T07:59:14Z",
@@ -251,9 +263,18 @@
           ]
         },
         {
+          "full_name": "vercel-labs/tui",
+          "html_url": "https://github.com/vercel-labs/tui",
+          "stargazers_count": 429,
+          "language": "TypeScript",
+          "description": "Fast terminal apps in TypeScript, compiled to native",
+          "created_at": "2026-12-05T01:34:25Z",
+          "topics": []
+        },
+        {
           "full_name": "Donglai-Wang/scholar-board",
           "html_url": "https://github.com/Donglai-Wang/scholar-board",
-          "stargazers_count": 319,
+          "stargazers_count": 425,
           "language": "TypeScript",
           "description": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
           "created_at": "2026-11-30T11:44:24Z",
@@ -274,30 +295,12 @@
           ]
         },
         {
-          "full_name": "theNetworkChuck/the-burrow",
-          "html_url": "https://github.com/theNetworkChuck/the-burrow",
-          "stargazers_count": 283,
+          "full_name": "coytx/gora",
+          "html_url": "https://github.com/coytx/gora",
+          "stargazers_count": 413,
           "language": "TypeScript",
-          "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
-          "created_at": "2026-12-01T02:06:24Z",
-          "topics": [
-            "bun",
-            "dashboard",
-            "family-portal",
-            "home-assistant",
-            "networkchuck",
-            "react",
-            "skylight-calendar",
-            "sqlite"
-          ]
-        },
-        {
-          "full_name": "RinNguyens/vnlogos",
-          "html_url": "https://github.com/RinNguyens/vnlogos",
-          "stargazers_count": 257,
-          "language": "TypeScript",
-          "description": "Logos of Vietnamese banks and merchant brands, with colours, statement spellings and MCCs. npx CLI, npm package, React components and a shadcn registry.",
-          "created_at": "2026-11-28T11:40:30Z",
+          "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+          "created_at": "2026-12-05T15:53:49Z",
           "topics": []
         }
       ]
@@ -308,9 +311,9 @@
         {
           "full_name": "mocasus/unprompted",
           "html_url": "https://github.com/mocasus/unprompted",
-          "stargazers_count": 669,
+          "stargazers_count": 696,
           "language": "JavaScript",
-          "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+          "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
           "created_at": "2026-11-29T15:09:21Z",
           "topics": [
             "accessibility",
@@ -335,9 +338,27 @@
           ]
         },
         {
+          "full_name": "xikhar/pixelcore",
+          "html_url": "https://github.com/xikhar/pixelcore",
+          "stargazers_count": 583,
+          "language": "JavaScript",
+          "description": "An Agent Skill for making pixel art games and animations",
+          "created_at": "2026-12-04T00:52:37Z",
+          "topics": []
+        },
+        {
+          "full_name": "huladabang/luci-theme-maofan",
+          "html_url": "https://github.com/huladabang/luci-theme-maofan",
+          "stargazers_count": 482,
+          "language": "JavaScript",
+          "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+          "created_at": "2026-12-02T13:34:33Z",
+          "topics": []
+        },
+        {
           "full_name": "matheusmongarde/zapflow",
           "html_url": "https://github.com/matheusmongarde/zapflow",
-          "stargazers_count": 367,
+          "stargazers_count": 392,
           "language": "JavaScript",
           "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
           "created_at": "2026-12-02T01:45:35Z",
@@ -365,27 +386,9 @@
           ]
         },
         {
-          "full_name": "xikhar/pixelcore",
-          "html_url": "https://github.com/xikhar/pixelcore",
-          "stargazers_count": 348,
-          "language": "JavaScript",
-          "description": "An Agent Skill for making pixel art games and animations",
-          "created_at": "2026-12-04T00:52:37Z",
-          "topics": []
-        },
-        {
-          "full_name": "huladabang/luci-theme-maofan",
-          "html_url": "https://github.com/huladabang/luci-theme-maofan",
-          "stargazers_count": 339,
-          "language": "JavaScript",
-          "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-          "created_at": "2026-12-02T13:34:33Z",
-          "topics": []
-        },
-        {
           "full_name": "Amanshakya-code/BitsLogicReelAutomation",
           "html_url": "https://github.com/Amanshakya-code/BitsLogicReelAutomation",
-          "stargazers_count": 250,
+          "stargazers_count": 256,
           "language": "JavaScript",
           "description": null,
           "created_at": "2026-11-30T14:42:01Z",
@@ -399,7 +402,7 @@
         {
           "full_name": "wrong-nebula/forma",
           "html_url": "https://github.com/wrong-nebula/forma",
-          "stargazers_count": 8677,
+          "stargazers_count": 10674,
           "language": "Rust",
           "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "created_at": "2026-12-02T18:09:07Z",
@@ -415,54 +418,51 @@
           ]
         },
         {
-          "full_name": "lobomfz/VIctory-xmem",
-          "html_url": "https://github.com/lobomfz/VIctory-xmem",
-          "stargazers_count": 2172,
+          "full_name": "openai/mcpfs",
+          "html_url": "https://github.com/openai/mcpfs",
+          "stargazers_count": 2213,
           "language": "Rust",
-          "description": null,
-          "created_at": "2026-11-28T02:16:43Z",
+          "description": "MCP Filesystem Tools",
+          "created_at": "2026-12-01T22:52:12Z",
           "topics": []
-        },
-        {
-          "full_name": "DEEIX-AI/cpui",
-          "html_url": "https://github.com/DEEIX-AI/cpui",
-          "stargazers_count": 1144,
-          "language": "Rust",
-          "description": "Native desktop apps in Rust, rendered on the CPU.",
-          "created_at": "2026-11-28T09:44:59Z",
-          "topics": [
-            "cpui",
-            "framework",
-            "gui",
-            "icons",
-            "immediate-mode",
-            "rust",
-            "ui"
-          ]
         },
         {
           "full_name": "finiteloop/truss",
           "html_url": "https://github.com/finiteloop/truss",
-          "stargazers_count": 831,
+          "stargazers_count": 853,
           "language": "Rust",
           "description": "Truss is a programming language designed for agent-written software",
           "created_at": "2026-11-30T05:06:40Z",
           "topics": []
         },
         {
-          "full_name": "tshadofr/Leila",
-          "html_url": "https://github.com/tshadofr/Leila",
-          "stargazers_count": 729,
+          "full_name": "DimitriFourny/vibeOS",
+          "html_url": "https://github.com/DimitriFourny/vibeOS",
+          "stargazers_count": 680,
           "language": "Rust",
-          "description": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
-          "created_at": "2026-11-28T18:09:03Z",
+          "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+          "created_at": "2026-12-04T07:40:42Z",
+          "topics": []
+        },
+        {
+          "full_name": "VRonGitHub/RustCord",
+          "html_url": "https://github.com/VRonGitHub/RustCord",
+          "stargazers_count": 587,
+          "language": "Rust",
+          "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+          "created_at": "2026-12-02T18:00:25Z",
           "topics": [
-            "dlss",
-            "emulation",
-            "launcher",
+            "desktop-app",
+            "discord",
+            "discord-client",
+            "egui",
+            "electron-alternative",
+            "lightweight",
+            "linux",
+            "macos",
+            "native-app",
             "rust",
-            "tauri",
-            "xbox"
+            "windows"
           ]
         }
       ]
@@ -471,29 +471,9 @@
       "title": "Go",
       "repos": [
         {
-          "full_name": "Nwflower/Reims-Go",
-          "html_url": "https://github.com/Nwflower/Reims-Go",
-          "stargazers_count": 2466,
-          "language": "Go",
-          "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-          "created_at": "2026-11-28T10:38:22Z",
-          "topics": [
-            "golang",
-            "gpu-acceleration",
-            "macos",
-            "qemu",
-            "reims-vgpu",
-            "virtual-machine",
-            "vulkan",
-            "wails",
-            "whpx",
-            "windows"
-          ]
-        },
-        {
           "full_name": "Futureppo/fuck_baidunetdisk",
           "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
-          "stargazers_count": 1035,
+          "stargazers_count": 1237,
           "language": "Go",
           "description": "去你妈的限速，百度网盘不限速下载！",
           "created_at": "2026-11-30T11:52:19Z",
@@ -509,7 +489,7 @@
         {
           "full_name": "Licoy/huncrow",
           "html_url": "https://github.com/Licoy/huncrow",
-          "stargazers_count": 169,
+          "stargazers_count": 175,
           "language": "Go",
           "description": "A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and terminal. | 基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器，内置 LSP、Git 图谱、Markdown 预览与集成终端。",
           "created_at": "2026-11-30T08:05:57Z",
@@ -531,7 +511,7 @@
         {
           "full_name": "rohamrajabzadeh/raspberry-vpn",
           "html_url": "https://github.com/rohamrajabzadeh/raspberry-vpn",
-          "stargazers_count": 154,
+          "stargazers_count": 160,
           "language": "Go",
           "description": "Turn a Raspberry Pi into a WiFi access point that sends everything through a VPN. Web panel, kill switch, Double VPN.",
           "created_at": "2026-12-01T14:13:22Z",
@@ -544,9 +524,18 @@
           ]
         },
         {
+          "full_name": "LostAttractor/kaguya",
+          "html_url": "https://github.com/LostAttractor/kaguya",
+          "stargazers_count": 143,
+          "language": "Go",
+          "description": "High-performance Linux transparent proxy powered by eBPF",
+          "created_at": "2026-12-04T17:37:55Z",
+          "topics": []
+        },
+        {
           "full_name": "minhdevtry/agy-byom",
           "html_url": "https://github.com/minhdevtry/agy-byom",
-          "stargazers_count": 133,
+          "stargazers_count": 141,
           "language": "Go",
           "description": "BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/GPT. Local gateway, zero OAuth interference. Linux/macOS/Windows.",
           "created_at": "2026-11-29T17:45:21Z",
@@ -578,39 +567,23 @@
   ],
   "topics": [
     {
-      "name": "rust",
+      "name": "ai-agents",
       "count": 5
     },
     {
-      "name": "ai-agents",
-      "count": 4
-    },
-    {
-      "name": "golang",
-      "count": 4
-    },
-    {
       "name": "mcp",
+      "count": 4
+    },
+    {
+      "name": "rust",
       "count": 3
     },
     {
-      "name": "macos",
+      "name": "claude",
       "count": 3
     },
     {
-      "name": "windows",
-      "count": 3
-    },
-    {
-      "name": "open-source",
-      "count": 3
-    },
-    {
-      "name": "typescript",
-      "count": 3
-    },
-    {
-      "name": "react",
+      "name": "ollama",
       "count": 3
     },
     {
@@ -623,6 +596,22 @@
     },
     {
       "name": "cad",
+      "count": 2
+    },
+    {
+      "name": "gltf",
+      "count": 2
+    },
+    {
+      "name": "step",
+      "count": 2
+    },
+    {
+      "name": "chatbot",
+      "count": 2
+    },
+    {
+      "name": "developer-tools",
       "count": 2
     }
   ]
