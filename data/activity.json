@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:39:28Z",
+  "generated_at": "2026-12-08T15:09:49Z",
   "bot": {
     "status": "online",
     "current_task": "Building: #1 Add a hello world script",
@@ -12,6 +12,12 @@
     "total_commits": 6
   },
   "timeline": [
+    {
+      "time": "2026-12-07T14:39:28Z",
+      "kind": "commit",
+      "title": "chore: refresh site data",
+      "detail": "Commit 74c8c5c"
+    },
     {
       "time": "2026-12-06T12:52:19Z",
       "kind": "commit",
@@ -43,12 +49,6 @@
       "detail": "Commit f56df08"
     },
     {
-      "time": "2026-11-30T14:53:10Z",
-      "kind": "commit",
-      "title": "chore: refresh site data",
-      "detail": "Commit e6f0179"
-    },
-    {
       "time": "2026-11-17T13:20:05Z",
       "kind": "task",
       "title": "#1 Add a hello world script",
@@ -56,6 +56,12 @@
     }
   ],
   "recent_commits": [
+    {
+      "sha": "74c8c5c",
+      "message": "chore: refresh site data",
+      "url": "https://github.com/roadtosiliconvalley/eskonworks/commit/74c8c5c43bb057d5f8a27b067d65cc26c9464243",
+      "date": "2026-12-07T14:39:28Z"
+    },
     {
       "sha": "bd8aff7",
       "message": "chore: refresh site data",
@@ -85,12 +91,6 @@
       "message": "chore: refresh site data",
       "url": "https://github.com/roadtosiliconvalley/eskonworks/commit/f56df0837072681eea46802180f43368869a3603",
       "date": "2026-12-01T22:13:27Z"
-    },
-    {
-      "sha": "e6f0179",
-      "message": "chore: refresh site data",
-      "url": "https://github.com/roadtosiliconvalley/eskonworks/commit/e6f0179dbd71f59f63561da310d02da6710a16da",
-      "date": "2026-11-30T14:53:10Z"
     }
   ],
   "open_issues": [
