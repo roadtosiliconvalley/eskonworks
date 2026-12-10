@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 17:37 UTC",
+  "generated_at": "2026-12-10 19:13 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -7,45 +7,18 @@
       "title": "Overall",
       "repos": [
         {
-          "full_name": "wrong-nebula/sculta",
-          "html_url": "https://github.com/wrong-nebula/sculta",
-          "stargazers_count": 15307,
-          "language": "Rust",
-          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "created_at": "2026-12-02T18:09:07Z",
-          "topics": [
-            "3d",
-            "3mf",
-            "ai-agents",
-            "cad",
-            "gltf",
-            "mcp",
-            "rust",
-            "step"
-          ]
-        },
-        {
           "full_name": "larpcity/larp",
           "html_url": "https://github.com/larpcity/larp",
-          "stargazers_count": 13697,
+          "stargazers_count": 15457,
           "language": "HLSL",
           "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
           "created_at": "2026-12-05T11:09:19Z",
           "topics": []
         },
         {
-          "full_name": "mxhm11cr/WSM",
-          "html_url": "https://github.com/mxhm11cr/WSM",
-          "stargazers_count": 6388,
-          "language": "C++",
-          "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-          "created_at": "2026-12-02T08:36:55Z",
-          "topics": []
-        },
-        {
           "full_name": "HKUDS/Game-Anything",
           "html_url": "https://github.com/HKUDS/Game-Anything",
-          "stargazers_count": 4393,
+          "stargazers_count": 5715,
           "language": "JavaScript",
           "description": "Game-Anything: Play Games. Learn Anything",
           "created_at": "2026-12-06T05:12:35Z",
@@ -63,9 +36,22 @@
           ]
         },
         {
+          "full_name": "tiann/iDroid",
+          "html_url": "https://github.com/tiann/iDroid",
+          "stargazers_count": 4362,
+          "language": "C++",
+          "description": "Open an app. You're in iOS.",
+          "created_at": "2026-12-09T12:52:57Z",
+          "topics": [
+            "android",
+            "ios",
+            "virtual-machine"
+          ]
+        },
+        {
           "full_name": "RitOnchain/awesome-claude-trading",
           "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "stargazers_count": 3101,
+          "stargazers_count": 4173,
           "language": "Python",
           "description": "Curated list of awesome Claude trading resources.",
           "created_at": "2026-12-08T10:52:45Z",
@@ -75,48 +61,64 @@
           ]
         },
         {
-          "full_name": "MiniMax-AI/MFlashKV",
-          "html_url": "https://github.com/MiniMax-AI/MFlashKV",
-          "stargazers_count": 2609,
-          "language": "C++",
-          "description": null,
-          "created_at": "2026-12-05T06:13:39Z",
-          "topics": []
-        },
-        {
           "full_name": "Covex-Code/covex-neuron",
           "html_url": "https://github.com/Covex-Code/covex-neuron",
-          "stargazers_count": 2357,
+          "stargazers_count": 2913,
           "language": "Python",
           "description": null,
           "created_at": "2026-12-05T14:06:06Z",
           "topics": []
         },
         {
+          "full_name": "MiniMax-AI/MFlashKV",
+          "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+          "stargazers_count": 2836,
+          "language": "C++",
+          "description": null,
+          "created_at": "2026-12-05T06:13:39Z",
+          "topics": []
+        },
+        {
+          "full_name": "51bodila/quant-trading-math",
+          "html_url": "https://github.com/51bodila/quant-trading-math",
+          "stargazers_count": 2818,
+          "language": "Python",
+          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "created_at": "2026-12-09T22:03:13Z",
+          "topics": [
+            "algorithmic-trading",
+            "black-scholes",
+            "python",
+            "quant",
+            "quant-interview",
+            "quantitative-finance"
+          ]
+        },
+        {
           "full_name": "xikhar/pixelcore",
           "html_url": "https://github.com/xikhar/pixelcore",
-          "stargazers_count": 2218,
+          "stargazers_count": 2382,
           "language": "JavaScript",
           "description": "An Agent Skill for making pixel art games and animations",
           "created_at": "2026-12-04T00:52:37Z",
           "topics": []
         },
         {
-          "full_name": "luka0x12/Lyra",
-          "html_url": "https://github.com/luka0x12/Lyra",
-          "stargazers_count": 1916,
-          "language": "Python",
-          "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-          "created_at": "2026-12-02T20:52:39Z",
-          "topics": []
-        },
-        {
           "full_name": "sai2fast/zword",
           "html_url": "https://github.com/sai2fast/zword",
-          "stargazers_count": 1737,
+          "stargazers_count": 2085,
           "language": "Rust",
           "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
           "created_at": "2026-12-07T06:58:03Z",
+          "topics": []
+        },
+        {
+          "full_name": "QwinkleTee/fastsh",
+          "html_url": "https://github.com/QwinkleTee/fastsh",
+          "stargazers_count": 1840,
+          "language": "Rust",
+          "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+          "created_at": "2026-12-06T10:15:16Z",
           "topics": []
         }
       ]
@@ -127,7 +129,7 @@
         {
           "full_name": "RitOnchain/awesome-claude-trading",
           "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "stargazers_count": 3101,
+          "stargazers_count": 4173,
           "language": "Python",
           "description": "Curated list of awesome Claude trading resources.",
           "created_at": "2026-12-08T10:52:45Z",
@@ -139,25 +141,32 @@
         {
           "full_name": "Covex-Code/covex-neuron",
           "html_url": "https://github.com/Covex-Code/covex-neuron",
-          "stargazers_count": 2357,
+          "stargazers_count": 2913,
           "language": "Python",
           "description": null,
           "created_at": "2026-12-05T14:06:06Z",
           "topics": []
         },
         {
-          "full_name": "luka0x12/Lyra",
-          "html_url": "https://github.com/luka0x12/Lyra",
-          "stargazers_count": 1916,
+          "full_name": "51bodila/quant-trading-math",
+          "html_url": "https://github.com/51bodila/quant-trading-math",
+          "stargazers_count": 2820,
           "language": "Python",
-          "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-          "created_at": "2026-12-02T20:52:39Z",
-          "topics": []
+          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "created_at": "2026-12-09T22:03:13Z",
+          "topics": [
+            "algorithmic-trading",
+            "black-scholes",
+            "python",
+            "quant",
+            "quant-interview",
+            "quantitative-finance"
+          ]
         },
         {
           "full_name": "datawhalechina/how-agentic",
           "html_url": "https://github.com/datawhalechina/how-agentic",
-          "stargazers_count": 1332,
+          "stargazers_count": 1484,
           "language": "Python",
           "description": "📚 《从零开始设计智能体》",
           "created_at": "2026-12-04T11:00:47Z",
@@ -166,7 +175,7 @@
         {
           "full_name": "RX-003/g1-multiline-research",
           "html_url": "https://github.com/RX-003/g1-multiline-research",
-          "stargazers_count": 1246,
+          "stargazers_count": 1276,
           "language": "Python",
           "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
           "created_at": "2026-12-03T15:07:52Z",
@@ -178,39 +187,37 @@
       "title": "TypeScript",
       "repos": [
         {
-          "full_name": "mrnote-ai/MRNote",
-          "html_url": "https://github.com/mrnote-ai/MRNote",
-          "stargazers_count": 1181,
+          "full_name": "Misakago/langcore-live2d-studio",
+          "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+          "stargazers_count": 1499,
           "language": "TypeScript",
-          "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-          "created_at": "2026-12-02T12:46:30Z",
+          "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+          "created_at": "2026-12-09T12:17:22Z",
           "topics": [
-            "ai",
-            "app",
-            "crdt",
-            "docx",
-            "editor",
-            "electron",
-            "knowledge-base",
-            "markdown",
-            "mcp",
-            "miro",
-            "notes",
-            "notion",
-            "notion-alternative",
-            "office-suite",
-            "pptx",
-            "table",
-            "whiteboard",
-            "wiki",
-            "workspace",
-            "xlsx"
+            "2d-animation",
+            "agent-skills",
+            "ai-agent",
+            "anime",
+            "arkit",
+            "avatar",
+            "cloudflare-workers",
+            "face-tracking",
+            "gemini",
+            "live2d",
+            "mediapipe",
+            "nano-banana-3",
+            "physics",
+            "react",
+            "typescript",
+            "vtuber",
+            "webgl2",
+            "zero-sdk"
           ]
         },
         {
           "full_name": "BilibiliSponsorBlock/plugin",
           "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
-          "stargazers_count": 894,
+          "stargazers_count": 1110,
           "language": "TypeScript",
           "description": "小电视空降助手（Re 复活版？）",
           "created_at": "2026-12-05T08:21:46Z",
@@ -219,25 +226,16 @@
         {
           "full_name": "vercel-labs/tui",
           "html_url": "https://github.com/vercel-labs/tui",
-          "stargazers_count": 711,
+          "stargazers_count": 765,
           "language": "TypeScript",
           "description": "Fast terminal apps in TypeScript, compiled to native",
           "created_at": "2026-12-05T01:34:25Z",
           "topics": []
         },
         {
-          "full_name": "bruceblay/materia-ui",
-          "html_url": "https://github.com/bruceblay/materia-ui",
-          "stargazers_count": 641,
-          "language": "TypeScript",
-          "description": null,
-          "created_at": "2026-12-06T18:08:40Z",
-          "topics": []
-        },
-        {
           "full_name": "DominikScholz/walzer",
           "html_url": "https://github.com/DominikScholz/walzer",
-          "stargazers_count": 618,
+          "stargazers_count": 682,
           "language": "TypeScript",
           "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
           "created_at": "2026-12-07T22:52:50Z",
@@ -252,6 +250,15 @@
             "wasm",
             "web-audio"
           ]
+        },
+        {
+          "full_name": "bruceblay/materia-ui",
+          "html_url": "https://github.com/bruceblay/materia-ui",
+          "stargazers_count": 670,
+          "language": "TypeScript",
+          "description": null,
+          "created_at": "2026-12-06T18:08:40Z",
+          "topics": []
         }
       ]
     },
@@ -261,7 +268,7 @@
         {
           "full_name": "HKUDS/Game-Anything",
           "html_url": "https://github.com/HKUDS/Game-Anything",
-          "stargazers_count": 4393,
+          "stargazers_count": 5715,
           "language": "JavaScript",
           "description": "Game-Anything: Play Games. Learn Anything",
           "created_at": "2026-12-06T05:12:35Z",
@@ -281,7 +288,7 @@
         {
           "full_name": "xikhar/pixelcore",
           "html_url": "https://github.com/xikhar/pixelcore",
-          "stargazers_count": 2218,
+          "stargazers_count": 2382,
           "language": "JavaScript",
           "description": "An Agent Skill for making pixel art games and animations",
           "created_at": "2026-12-04T00:52:37Z",
@@ -290,7 +297,7 @@
         {
           "full_name": "Aditya1404Sal/wasmdroid",
           "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
-          "stargazers_count": 844,
+          "stargazers_count": 1130,
           "language": "JavaScript",
           "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
           "created_at": "2026-12-06T06:16:11Z",
@@ -310,43 +317,22 @@
           ]
         },
         {
-          "full_name": "huladabang/luci-theme-maofan",
-          "html_url": "https://github.com/huladabang/luci-theme-maofan",
-          "stargazers_count": 776,
+          "full_name": "murasamelabo/how-ad-works",
+          "html_url": "https://github.com/murasamelabo/how-ad-works",
+          "stargazers_count": 402,
           "language": "JavaScript",
-          "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-          "created_at": "2026-12-02T13:34:33Z",
+          "description": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
+          "created_at": "2026-12-04T08:28:48Z",
           "topics": []
         },
         {
-          "full_name": "matheusmongarde/zapflow",
-          "html_url": "https://github.com/matheusmongarde/zapflow",
-          "stargazers_count": 493,
+          "full_name": "limin112/paperX",
+          "html_url": "https://github.com/limin112/paperX",
+          "stargazers_count": 397,
           "language": "JavaScript",
-          "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-          "created_at": "2026-12-02T01:45:35Z",
-          "topics": [
-            "ai-agents",
-            "baileys",
-            "brasil",
-            "chatbot",
-            "claude",
-            "crm",
-            "kanban",
-            "mcp",
-            "nodejs",
-            "open-source",
-            "openai",
-            "pix",
-            "react",
-            "self-hosted",
-            "sqlite",
-            "typescript",
-            "whatsapp",
-            "whatsapp-api",
-            "whatsapp-bot",
-            "whatsapp-crm"
-          ]
+          "description": null,
+          "created_at": "2026-12-05T12:31:19Z",
+          "topics": []
         }
       ]
     },
@@ -354,27 +340,9 @@
       "title": "Rust",
       "repos": [
         {
-          "full_name": "wrong-nebula/sculta",
-          "html_url": "https://github.com/wrong-nebula/sculta",
-          "stargazers_count": 15308,
-          "language": "Rust",
-          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "created_at": "2026-12-02T18:09:07Z",
-          "topics": [
-            "3d",
-            "3mf",
-            "ai-agents",
-            "cad",
-            "gltf",
-            "mcp",
-            "rust",
-            "step"
-          ]
-        },
-        {
           "full_name": "sai2fast/zword",
           "html_url": "https://github.com/sai2fast/zword",
-          "stargazers_count": 1737,
+          "stargazers_count": 2085,
           "language": "Rust",
           "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
           "created_at": "2026-12-07T06:58:03Z",
@@ -383,7 +351,7 @@
         {
           "full_name": "QwinkleTee/fastsh",
           "html_url": "https://github.com/QwinkleTee/fastsh",
-          "stargazers_count": 1436,
+          "stargazers_count": 1840,
           "language": "Rust",
           "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
           "created_at": "2026-12-06T10:15:16Z",
@@ -392,7 +360,7 @@
         {
           "full_name": "EL4CTEO/rust-blender-mcp",
           "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
-          "stargazers_count": 1130,
+          "stargazers_count": 1207,
           "language": "Rust",
           "description": "Blender MCP, in Rust. 20x faster tool calls.",
           "created_at": "2026-12-03T19:33:16Z",
@@ -417,7 +385,7 @@
         {
           "full_name": "nvdriver/nvdriver-windows",
           "html_url": "https://github.com/nvdriver/nvdriver-windows",
-          "stargazers_count": 1037,
+          "stargazers_count": 1190,
           "language": "Rust",
           "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
           "created_at": "2026-12-03T00:52:13Z",
@@ -431,6 +399,15 @@
             "wddm",
             "windows"
           ]
+        },
+        {
+          "full_name": "DimitriFourny/vibeOS",
+          "html_url": "https://github.com/DimitriFourny/vibeOS",
+          "stargazers_count": 990,
+          "language": "Rust",
+          "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+          "created_at": "2026-12-04T07:40:42Z",
+          "topics": []
         }
       ]
     },
@@ -438,39 +415,9 @@
       "title": "Go",
       "repos": [
         {
-          "full_name": "boracomet/go-anything",
-          "html_url": "https://github.com/boracomet/go-anything",
-          "stargazers_count": 350,
-          "language": "Go",
-          "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-          "created_at": "2026-12-02T15:53:40Z",
-          "topics": [
-            "agent-skills",
-            "claude-code",
-            "cli",
-            "code-migration",
-            "codex",
-            "ffi",
-            "golang",
-            "java",
-            "javascript",
-            "mcp",
-            "migration",
-            "napi",
-            "performance",
-            "porting",
-            "pyo3",
-            "python",
-            "rewrite",
-            "ruby",
-            "rust",
-            "typescript"
-          ]
-        },
-        {
           "full_name": "motease/tibridge-ce",
           "html_url": "https://github.com/motease/tibridge-ce",
-          "stargazers_count": 260,
+          "stargazers_count": 308,
           "language": "Go",
           "description": "让数据融入业务，让智能走进应用",
           "created_at": "2026-12-04T06:46:40Z",
@@ -479,29 +426,49 @@
         {
           "full_name": "ConnectChats/ConnectChats",
           "html_url": "https://github.com/ConnectChats/ConnectChats",
-          "stargazers_count": 192,
+          "stargazers_count": 194,
           "language": "Go",
-          "description": "The code that encrypts stored messages in ConnectChats",
+          "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
           "created_at": "2026-12-03T03:36:27Z",
+          "topics": []
+        },
+        {
+          "full_name": "egoist/motionscript",
+          "html_url": "https://github.com/egoist/motionscript",
+          "stargazers_count": 193,
+          "language": "Go",
+          "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
+          "created_at": "2026-12-09T09:29:00Z",
           "topics": []
         },
         {
           "full_name": "LostAttractor/kaguya",
           "html_url": "https://github.com/LostAttractor/kaguya",
-          "stargazers_count": 155,
+          "stargazers_count": 156,
           "language": "Go",
           "description": "High-performance Linux transparent proxy powered by eBPF",
           "created_at": "2026-12-04T17:37:55Z",
           "topics": []
         },
         {
-          "full_name": "egoist/motionscript",
-          "html_url": "https://github.com/egoist/motionscript",
-          "stargazers_count": 112,
+          "full_name": "therandomsecurityguy/aperture",
+          "html_url": "https://github.com/therandomsecurityguy/aperture",
+          "stargazers_count": 102,
           "language": "Go",
-          "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
-          "created_at": "2026-12-09T09:29:00Z",
-          "topics": []
+          "description": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
+          "created_at": "2026-12-03T18:40:17Z",
+          "topics": [
+            "agent-security",
+            "ai-agents",
+            "golang",
+            "llm-security",
+            "mcp",
+            "observability",
+            "post-quantum",
+            "pqc",
+            "security",
+            "typescript"
+          ]
         }
       ]
     }
@@ -509,26 +476,18 @@
   "topics": [
     {
       "name": "ai-agents",
-      "count": 6
-    },
-    {
-      "name": "mcp",
-      "count": 6
-    },
-    {
-      "name": "rust",
-      "count": 6
-    },
-    {
-      "name": "claude",
       "count": 4
     },
     {
-      "name": "3d",
-      "count": 3
+      "name": "algorithmic-trading",
+      "count": 4
     },
     {
       "name": "llm",
+      "count": 3
+    },
+    {
+      "name": "claude",
       "count": 3
     },
     {
@@ -536,23 +495,31 @@
       "count": 3
     },
     {
-      "name": "3mf",
-      "count": 2
-    },
-    {
-      "name": "cad",
-      "count": 2
-    },
-    {
-      "name": "gltf",
-      "count": 2
-    },
-    {
-      "name": "step",
-      "count": 2
+      "name": "rust",
+      "count": 3
     },
     {
       "name": "agentic-ai",
+      "count": 2
+    },
+    {
+      "name": "browser-games",
+      "count": 2
+    },
+    {
+      "name": "edtech",
+      "count": 2
+    },
+    {
+      "name": "game-based-learning",
+      "count": 2
+    },
+    {
+      "name": "game-development",
+      "count": 2
+    },
+    {
+      "name": "game-generation",
       "count": 2
     }
   ]
