@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 20:26 UTC",
+  "generated_at": "2026-12-12 19:16 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -9,7 +9,7 @@
         {
           "full_name": "larpcity/larp",
           "html_url": "https://github.com/larpcity/larp",
-          "stargazers_count": 16032,
+          "stargazers_count": 16428,
           "language": "HLSL",
           "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
           "created_at": "2026-12-05T11:09:19Z",
@@ -18,7 +18,7 @@
         {
           "full_name": "tiann/iDroid",
           "html_url": "https://github.com/tiann/iDroid",
-          "stargazers_count": 7805,
+          "stargazers_count": 9850,
           "language": "C++",
           "description": "Open an app. You're in iOS.",
           "created_at": "2026-12-09T12:52:57Z",
@@ -31,7 +31,7 @@
         {
           "full_name": "HKUDS/Game-Anything",
           "html_url": "https://github.com/HKUDS/Game-Anything",
-          "stargazers_count": 6195,
+          "stargazers_count": 6451,
           "language": "JavaScript",
           "description": "Game-Anything: Play Games. Learn Anything",
           "created_at": "2026-12-06T05:12:35Z",
@@ -51,7 +51,7 @@
         {
           "full_name": "51bodila/all-uncensored-ai",
           "html_url": "https://github.com/51bodila/all-uncensored-ai",
-          "stargazers_count": 4709,
+          "stargazers_count": 5653,
           "language": "Python",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "created_at": "2026-12-10T16:25:28Z",
@@ -72,9 +72,18 @@
           ]
         },
         {
+          "full_name": "skuza-oss/vodka",
+          "html_url": "https://github.com/skuza-oss/vodka",
+          "stargazers_count": 5321,
+          "language": "HLSL",
+          "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+          "created_at": "2026-12-06T21:12:44Z",
+          "topics": []
+        },
+        {
           "full_name": "RitOnchain/awesome-claude-trading",
           "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "stargazers_count": 4338,
+          "stargazers_count": 4414,
           "language": "Python",
           "description": "Curated list of awesome Claude trading resources.",
           "created_at": "2026-12-08T10:52:45Z",
@@ -86,7 +95,7 @@
         {
           "full_name": "51bodila/quant-trading-math",
           "html_url": "https://github.com/51bodila/quant-trading-math",
-          "stargazers_count": 3383,
+          "stargazers_count": 3644,
           "language": "Python",
           "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
           "created_at": "2026-12-09T22:03:13Z",
@@ -102,7 +111,7 @@
         {
           "full_name": "Covex-Code/covex-neuron",
           "html_url": "https://github.com/Covex-Code/covex-neuron",
-          "stargazers_count": 3372,
+          "stargazers_count": 3475,
           "language": "Python",
           "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
           "created_at": "2026-12-05T14:06:06Z",
@@ -117,50 +126,22 @@
           ]
         },
         {
-          "full_name": "skuza-oss/vodka",
-          "html_url": "https://github.com/skuza-oss/vodka",
-          "stargazers_count": 3190,
-          "language": "HLSL",
-          "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "created_at": "2026-12-06T21:12:44Z",
-          "topics": []
-        },
-        {
           "full_name": "MiniMax-AI/MFlashKV",
           "html_url": "https://github.com/MiniMax-AI/MFlashKV",
-          "stargazers_count": 2986,
+          "stargazers_count": 3061,
           "language": "C++",
           "description": null,
           "created_at": "2026-12-05T06:13:39Z",
           "topics": []
         },
         {
-          "full_name": "Misakago/langcore-live2d-studio",
-          "html_url": "https://github.com/Misakago/langcore-live2d-studio",
-          "stargazers_count": 2583,
-          "language": "TypeScript",
-          "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-          "created_at": "2026-12-09T12:17:22Z",
-          "topics": [
-            "2d-animation",
-            "agent-skills",
-            "ai-agent",
-            "anime",
-            "arkit",
-            "avatar",
-            "cloudflare-workers",
-            "face-tracking",
-            "gemini",
-            "live2d",
-            "mediapipe",
-            "nano-banana-3",
-            "physics",
-            "react",
-            "typescript",
-            "vtuber",
-            "webgl2",
-            "zero-sdk"
-          ]
+          "full_name": "QwenLM/Qwen-SVG",
+          "html_url": "https://github.com/QwenLM/Qwen-SVG",
+          "stargazers_count": 2870,
+          "language": null,
+          "description": null,
+          "created_at": "2026-12-08T14:10:15Z",
+          "topics": []
         }
       ]
     },
@@ -170,7 +151,7 @@
         {
           "full_name": "51bodila/all-uncensored-ai",
           "html_url": "https://github.com/51bodila/all-uncensored-ai",
-          "stargazers_count": 4709,
+          "stargazers_count": 5653,
           "language": "Python",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "created_at": "2026-12-10T16:25:28Z",
@@ -193,7 +174,7 @@
         {
           "full_name": "RitOnchain/awesome-claude-trading",
           "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "stargazers_count": 4338,
+          "stargazers_count": 4414,
           "language": "Python",
           "description": "Curated list of awesome Claude trading resources.",
           "created_at": "2026-12-08T10:52:45Z",
@@ -205,7 +186,7 @@
         {
           "full_name": "51bodila/quant-trading-math",
           "html_url": "https://github.com/51bodila/quant-trading-math",
-          "stargazers_count": 3383,
+          "stargazers_count": 3644,
           "language": "Python",
           "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
           "created_at": "2026-12-09T22:03:13Z",
@@ -221,7 +202,7 @@
         {
           "full_name": "Covex-Code/covex-neuron",
           "html_url": "https://github.com/Covex-Code/covex-neuron",
-          "stargazers_count": 3372,
+          "stargazers_count": 3475,
           "language": "Python",
           "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
           "created_at": "2026-12-05T14:06:06Z",
@@ -238,7 +219,7 @@
         {
           "full_name": "anshpay/simbox",
           "html_url": "https://github.com/anshpay/simbox",
-          "stargazers_count": 1831,
+          "stargazers_count": 2796,
           "language": "Python",
           "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
           "created_at": "2026-12-08T11:49:20Z",
@@ -265,7 +246,7 @@
         {
           "full_name": "Misakago/langcore-live2d-studio",
           "html_url": "https://github.com/Misakago/langcore-live2d-studio",
-          "stargazers_count": 2583,
+          "stargazers_count": 2870,
           "language": "TypeScript",
           "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
           "created_at": "2026-12-09T12:17:22Z",
@@ -293,7 +274,7 @@
         {
           "full_name": "anomalyco/tear",
           "html_url": "https://github.com/anomalyco/tear",
-          "stargazers_count": 1445,
+          "stargazers_count": 1632,
           "language": "TypeScript",
           "description": "Deterministic simulation and model-based testing. Verify your code.",
           "created_at": "2026-12-10T17:27:35Z",
@@ -302,7 +283,7 @@
         {
           "full_name": "BilibiliSponsorBlock/plugin",
           "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
-          "stargazers_count": 1293,
+          "stargazers_count": 1423,
           "language": "TypeScript",
           "description": "我将如闪电般空降！",
           "created_at": "2026-12-05T08:21:46Z",
@@ -311,7 +292,7 @@
         {
           "full_name": "vercel-labs/tui",
           "html_url": "https://github.com/vercel-labs/tui",
-          "stargazers_count": 807,
+          "stargazers_count": 820,
           "language": "TypeScript",
           "description": "Fast terminal apps in TypeScript, compiled to native",
           "created_at": "2026-12-05T01:34:25Z",
@@ -320,7 +301,7 @@
         {
           "full_name": "DominikScholz/walzer",
           "html_url": "https://github.com/DominikScholz/walzer",
-          "stargazers_count": 712,
+          "stargazers_count": 746,
           "language": "TypeScript",
           "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
           "created_at": "2026-12-07T22:52:50Z",
@@ -344,7 +325,7 @@
         {
           "full_name": "HKUDS/Game-Anything",
           "html_url": "https://github.com/HKUDS/Game-Anything",
-          "stargazers_count": 6195,
+          "stargazers_count": 6451,
           "language": "JavaScript",
           "description": "Game-Anything: Play Games. Learn Anything",
           "created_at": "2026-12-06T05:12:35Z",
@@ -362,18 +343,9 @@
           ]
         },
         {
-          "full_name": "xikhar/pixelcore",
-          "html_url": "https://github.com/xikhar/pixelcore",
-          "stargazers_count": 2561,
-          "language": "JavaScript",
-          "description": "An Agent Skill for making pixel art games and animations",
-          "created_at": "2026-12-04T00:52:37Z",
-          "topics": []
-        },
-        {
           "full_name": "Aditya1404Sal/wasmdroid",
           "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
-          "stargazers_count": 1328,
+          "stargazers_count": 1442,
           "language": "JavaScript",
           "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
           "created_at": "2026-12-06T06:16:11Z",
@@ -395,7 +367,7 @@
         {
           "full_name": "papapitufo/atlas",
           "html_url": "https://github.com/papapitufo/atlas",
-          "stargazers_count": 541,
+          "stargazers_count": 677,
           "language": "JavaScript",
           "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
           "created_at": "2026-12-07T16:42:54Z",
@@ -411,10 +383,19 @@
         {
           "full_name": "Jaciezyt/bot-avatar",
           "html_url": "https://github.com/Jaciezyt/bot-avatar",
-          "stargazers_count": 410,
+          "stargazers_count": 425,
           "language": "JavaScript",
           "description": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
           "created_at": "2026-12-09T14:22:36Z",
+          "topics": []
+        },
+        {
+          "full_name": "xikhar/playbanana3",
+          "html_url": "https://github.com/xikhar/playbanana3",
+          "stargazers_count": 403,
+          "language": "JavaScript",
+          "description": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
+          "created_at": "2026-12-08T19:48:58Z",
           "topics": []
         }
       ]
@@ -425,7 +406,7 @@
         {
           "full_name": "sai2fast/zword",
           "html_url": "https://github.com/sai2fast/zword",
-          "stargazers_count": 2489,
+          "stargazers_count": 2650,
           "language": "Rust",
           "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
           "created_at": "2026-12-07T06:58:03Z",
@@ -434,25 +415,16 @@
         {
           "full_name": "QwinkleTee/fastsh",
           "html_url": "https://github.com/QwinkleTee/fastsh",
-          "stargazers_count": 1979,
+          "stargazers_count": 2038,
           "language": "Rust",
           "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
           "created_at": "2026-12-06T10:15:16Z",
           "topics": []
         },
         {
-          "full_name": "DimitriFourny/vibeOS",
-          "html_url": "https://github.com/DimitriFourny/vibeOS",
-          "stargazers_count": 996,
-          "language": "Rust",
-          "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-          "created_at": "2026-12-04T07:40:42Z",
-          "topics": []
-        },
-        {
           "full_name": "erkamyaman/sleepytoken",
           "html_url": "https://github.com/erkamyaman/sleepytoken",
-          "stargazers_count": 855,
+          "stargazers_count": 1049,
           "language": "Rust",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "created_at": "2026-12-08T11:07:44Z",
@@ -474,23 +446,39 @@
           ]
         },
         {
-          "full_name": "agnogad/ohmyrust",
-          "html_url": "https://github.com/agnogad/ohmyrust",
-          "stargazers_count": 486,
+          "full_name": "Rover1218/PixelPerch",
+          "html_url": "https://github.com/Rover1218/PixelPerch",
+          "stargazers_count": 568,
           "language": "Rust",
-          "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
-          "created_at": "2026-12-05T20:30:32Z",
+          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "created_at": "2026-12-07T09:36:26Z",
           "topics": [
-            "agent-skill",
-            "antigravity",
-            "cargo",
-            "claude-code",
-            "clippy",
-            "codex",
-            "cursor",
-            "developer-tools",
-            "rust"
+            "customization",
+            "desktop-app",
+            "direct2d",
+            "dock",
+            "dynamic-island",
+            "notch",
+            "notch-app",
+            "open-source",
+            "productivity",
+            "ricing",
+            "rust",
+            "taskbar",
+            "taskbar-replacement",
+            "windows",
+            "windows-11",
+            "windows-customization"
           ]
+        },
+        {
+          "full_name": "renzyxreal/WacOS",
+          "html_url": "https://github.com/renzyxreal/WacOS",
+          "stargazers_count": 530,
+          "language": "Rust",
+          "description": null,
+          "created_at": "2026-12-05T20:12:49Z",
+          "topics": []
         }
       ]
     },
@@ -498,49 +486,58 @@
       "title": "Go",
       "repos": [
         {
-          "full_name": "motease/tibridge-ce",
-          "html_url": "https://github.com/motease/tibridge-ce",
-          "stargazers_count": 341,
+          "full_name": "openface-ai/openface",
+          "html_url": "https://github.com/openface-ai/openface",
+          "stargazers_count": 325,
           "language": "Go",
-          "description": "让数据融入业务，让智能走进应用",
-          "created_at": "2026-12-04T06:46:40Z",
+          "description": null,
+          "created_at": "2026-12-10T13:43:18Z",
           "topics": []
         },
         {
           "full_name": "egoist/motionscript",
           "html_url": "https://github.com/egoist/motionscript",
-          "stargazers_count": 212,
+          "stargazers_count": 238,
           "language": "Go",
           "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
           "created_at": "2026-12-09T09:29:00Z",
           "topics": []
         },
         {
-          "full_name": "LostAttractor/kaguya",
-          "html_url": "https://github.com/LostAttractor/kaguya",
-          "stargazers_count": 157,
+          "full_name": "KJGX66F/HomeIPHunter",
+          "html_url": "https://github.com/KJGX66F/HomeIPHunter",
+          "stargazers_count": 125,
           "language": "Go",
-          "description": "High-performance Linux transparent proxy powered by eBPF",
-          "created_at": "2026-12-04T17:37:55Z",
+          "description": "家宽猎手 HomeIPHunter：VPN Gate 免费家宽节点一键提取（Windows+安卓，只导出 .ovpn）",
+          "created_at": "2026-12-06T03:07:11Z",
           "topics": []
         },
         {
           "full_name": "boracomet/ohmyGO",
           "html_url": "https://github.com/boracomet/ohmyGO",
-          "stargazers_count": 103,
+          "stargazers_count": 107,
           "language": "Go",
           "description": "AI coding agent skill & zero-dep CLI toolkit for Go build caching, fast iteration, strict golangci-lint, AST audit gates, and verified porting.",
           "created_at": "2026-12-05T22:02:51Z",
           "topics": []
         },
         {
-          "full_name": "openface-ai/openface",
-          "html_url": "https://github.com/openface-ai/openface",
-          "stargazers_count": 102,
+          "full_name": "browser-use/ui-harness",
+          "html_url": "https://github.com/browser-use/ui-harness",
+          "stargazers_count": 94,
           "language": "Go",
-          "description": null,
-          "created_at": "2026-12-10T13:43:18Z",
-          "topics": []
+          "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
+          "created_at": "2026-12-08T17:47:54Z",
+          "topics": [
+            "ai-agents",
+            "browser-automation",
+            "claude-code",
+            "codex",
+            "computer-use",
+            "golang",
+            "macos",
+            "mcp"
+          ]
         }
       ]
     }
@@ -551,6 +548,10 @@
       "count": 5
     },
     {
+      "name": "ai-agents",
+      "count": 4
+    },
+    {
       "name": "python",
       "count": 4
     },
@@ -559,19 +560,7 @@
       "count": 4
     },
     {
-      "name": "ai-agents",
-      "count": 3
-    },
-    {
       "name": "cli",
-      "count": 3
-    },
-    {
-      "name": "typescript",
-      "count": 3
-    },
-    {
-      "name": "webgl2",
       "count": 3
     },
     {
@@ -592,6 +581,14 @@
     },
     {
       "name": "browser-games",
+      "count": 2
+    },
+    {
+      "name": "edtech",
+      "count": 2
+    },
+    {
+      "name": "game-based-learning",
       "count": 2
     }
   ]
