@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 15:02 UTC",
+  "generated_at": "2026-12-17 10:45 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -9,7 +9,7 @@
         {
           "full_name": "walidboulanouar/freefall",
           "html_url": "https://github.com/walidboulanouar/freefall",
-          "stargazers_count": 14949,
+          "stargazers_count": 22467,
           "language": "Python",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "created_at": "2026-12-15T00:03:35Z",
@@ -17,34 +17,27 @@
             "ai-agent",
             "claude",
             "computer-use",
+            "desktop-agent",
             "gemini",
+            "linux",
             "llm",
             "macos",
             "mcp",
             "open-source",
             "openai",
+            "screen-agent",
+            "skydive-alternative",
             "swift",
             "swiftui",
-            "voice-assistant"
-          ]
-        },
-        {
-          "full_name": "tiann/iDroid",
-          "html_url": "https://github.com/tiann/iDroid",
-          "stargazers_count": 14531,
-          "language": "C++",
-          "description": "Open an app. You're in iOS.",
-          "created_at": "2026-12-09T12:52:57Z",
-          "topics": [
-            "android",
-            "ios",
-            "virtual-machine"
+            "voice-assistant",
+            "voice-control",
+            "windows"
           ]
         },
         {
           "full_name": "51bodila/all-uncensored-ai",
           "html_url": "https://github.com/51bodila/all-uncensored-ai",
-          "stargazers_count": 7102,
+          "stargazers_count": 7221,
           "language": "Python",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "created_at": "2026-12-10T16:25:28Z",
@@ -64,307 +57,10 @@
             "uncensored-ai"
           ]
         },
-        {
-          "full_name": "51bodila/quant-trading-math",
-          "html_url": "https://github.com/51bodila/quant-trading-math",
-          "stargazers_count": 4030,
-          "language": "Python",
-          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "created_at": "2026-12-09T22:03:13Z",
-          "topics": [
-            "algorithmic-trading",
-            "black-scholes",
-            "python",
-            "quant",
-            "quant-interview",
-            "quantitative-finance"
-          ]
-        },
-        {
-          "full_name": "Misakago/langcore-live2d-studio",
-          "html_url": "https://github.com/Misakago/langcore-live2d-studio",
-          "stargazers_count": 3516,
-          "language": "TypeScript",
-          "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-          "created_at": "2026-12-09T12:17:22Z",
-          "topics": [
-            "2d-animation",
-            "agent-skills",
-            "ai-agent",
-            "anime",
-            "arkit",
-            "avatar",
-            "cloudflare-workers",
-            "face-tracking",
-            "gemini",
-            "live2d",
-            "mediapipe",
-            "nano-banana-3",
-            "physics",
-            "react",
-            "typescript",
-            "vtuber",
-            "webgl2",
-            "zero-sdk"
-          ]
-        },
-        {
-          "full_name": "RitOnchain/awesome-free-ai-apis",
-          "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-          "stargazers_count": 3027,
-          "language": "Python",
-          "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-          "created_at": "2026-12-10T15:21:20Z",
-          "topics": [
-            "awesome-list",
-            "free-llm-api"
-          ]
-        },
-        {
-          "full_name": "ACE-Music/ACE-Music-V1-Flash",
-          "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "stargazers_count": 2859,
-          "language": "Python",
-          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "created_at": "2026-12-11T04:21:45Z",
-          "topics": [
-            "llama-cpp",
-            "local-ai",
-            "looped-transformer",
-            "mlx",
-            "music-generation",
-            "song-generation",
-            "text-to-audio",
-            "text-to-music",
-            "vllm"
-          ]
-        },
-        {
-          "full_name": "anomalyco/blood",
-          "html_url": "https://github.com/anomalyco/blood",
-          "stargazers_count": 2187,
-          "language": null,
-          "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-          "created_at": "2026-12-12T01:26:58Z",
-          "topics": [
-            "algebraic-effects",
-            "blood",
-            "cli",
-            "compiler",
-            "programming-language",
-            "refinement-types",
-            "systems-programming"
-          ]
-        },
-        {
-          "full_name": "petergpt/cpp-3d-styles",
-          "html_url": "https://github.com/petergpt/cpp-3d-styles",
-          "stargazers_count": 2067,
-          "language": "C++",
-          "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-          "created_at": "2026-12-11T16:31:45Z",
-          "topics": []
-        },
-        {
-          "full_name": "anomalyco/tear",
-          "html_url": "https://github.com/anomalyco/tear",
-          "stargazers_count": 1936,
-          "language": "TypeScript",
-          "description": "Deterministic simulation and model-based testing. Verify your code.",
-          "created_at": "2026-12-10T17:27:35Z",
-          "topics": []
-        }
-      ]
-    },
-    {
-      "title": "Python",
-      "repos": [
-        {
-          "full_name": "walidboulanouar/freefall",
-          "html_url": "https://github.com/walidboulanouar/freefall",
-          "stargazers_count": 14951,
-          "language": "Python",
-          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "created_at": "2026-12-15T00:03:35Z",
-          "topics": [
-            "ai-agent",
-            "claude",
-            "computer-use",
-            "gemini",
-            "llm",
-            "macos",
-            "mcp",
-            "open-source",
-            "openai",
-            "swift",
-            "swiftui",
-            "voice-assistant"
-          ]
-        },
-        {
-          "full_name": "51bodila/all-uncensored-ai",
-          "html_url": "https://github.com/51bodila/all-uncensored-ai",
-          "stargazers_count": 7102,
-          "language": "Python",
-          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-          "created_at": "2026-12-10T16:25:28Z",
-          "topics": [
-            "abliterated",
-            "cli",
-            "gguf",
-            "llm",
-            "local-ai",
-            "local-llm",
-            "offline-ai",
-            "ollama",
-            "privacy",
-            "python",
-            "self-hosted",
-            "uncensored",
-            "uncensored-ai"
-          ]
-        },
-        {
-          "full_name": "51bodila/quant-trading-math",
-          "html_url": "https://github.com/51bodila/quant-trading-math",
-          "stargazers_count": 4030,
-          "language": "Python",
-          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "created_at": "2026-12-09T22:03:13Z",
-          "topics": [
-            "algorithmic-trading",
-            "black-scholes",
-            "python",
-            "quant",
-            "quant-interview",
-            "quantitative-finance"
-          ]
-        },
-        {
-          "full_name": "RitOnchain/awesome-free-ai-apis",
-          "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-          "stargazers_count": 3027,
-          "language": "Python",
-          "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-          "created_at": "2026-12-10T15:21:20Z",
-          "topics": [
-            "awesome-list",
-            "free-llm-api"
-          ]
-        },
-        {
-          "full_name": "ACE-Music/ACE-Music-V1-Flash",
-          "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "stargazers_count": 2859,
-          "language": "Python",
-          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "created_at": "2026-12-11T04:21:45Z",
-          "topics": [
-            "llama-cpp",
-            "local-ai",
-            "looped-transformer",
-            "mlx",
-            "music-generation",
-            "song-generation",
-            "text-to-audio",
-            "text-to-music",
-            "vllm"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "TypeScript",
-      "repos": [
-        {
-          "full_name": "Misakago/langcore-live2d-studio",
-          "html_url": "https://github.com/Misakago/langcore-live2d-studio",
-          "stargazers_count": 3516,
-          "language": "TypeScript",
-          "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-          "created_at": "2026-12-09T12:17:22Z",
-          "topics": [
-            "2d-animation",
-            "agent-skills",
-            "ai-agent",
-            "anime",
-            "arkit",
-            "avatar",
-            "cloudflare-workers",
-            "face-tracking",
-            "gemini",
-            "live2d",
-            "mediapipe",
-            "nano-banana-3",
-            "physics",
-            "react",
-            "typescript",
-            "vtuber",
-            "webgl2",
-            "zero-sdk"
-          ]
-        },
-        {
-          "full_name": "anomalyco/tear",
-          "html_url": "https://github.com/anomalyco/tear",
-          "stargazers_count": 1936,
-          "language": "TypeScript",
-          "description": "Deterministic simulation and model-based testing. Verify your code.",
-          "created_at": "2026-12-10T17:27:35Z",
-          "topics": []
-        },
-        {
-          "full_name": "future-agi/omega",
-          "html_url": "https://github.com/future-agi/omega",
-          "stargazers_count": 1203,
-          "language": "TypeScript",
-          "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-          "created_at": "2026-12-10T07:24:56Z",
-          "topics": [
-            "agent-framework",
-            "ai-agents",
-            "autonomous-agents",
-            "mcp",
-            "multi-agent",
-            "open-source",
-            "python",
-            "typescript"
-          ]
-        },
-        {
-          "full_name": "Jaciezyt/bot-avatar",
-          "html_url": "https://github.com/Jaciezyt/bot-avatar",
-          "stargazers_count": 476,
-          "language": "TypeScript",
-          "description": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
-          "created_at": "2026-12-09T14:22:36Z",
-          "topics": []
-        },
-        {
-          "full_name": "antfu/sketch-svg-match",
-          "html_url": "https://github.com/antfu/sketch-svg-match",
-          "stargazers_count": 394,
-          "language": "TypeScript",
-          "description": "Freehand sketch and visual similarity matching engine for SVG icons",
-          "created_at": "2026-12-09T10:50:34Z",
-          "topics": [
-            "freehand",
-            "icon-search",
-            "matching",
-            "search",
-            "sketch",
-            "svg"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "JavaScript",
-      "repos": [
         {
           "full_name": "saadkamal/opensky",
           "html_url": "https://github.com/saadkamal/opensky",
-          "stargazers_count": 1752,
+          "stargazers_count": 3986,
           "language": "JavaScript",
           "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "created_at": "2026-12-14T22:23:08Z",
@@ -392,6 +88,364 @@
           ]
         },
         {
+          "full_name": "ACE-Music/ACE-Music-V1-Flash",
+          "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "stargazers_count": 3664,
+          "language": "Python",
+          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+          "created_at": "2026-12-11T04:21:45Z",
+          "topics": [
+            "llama-cpp",
+            "local-ai",
+            "looped-transformer",
+            "mlx",
+            "music-generation",
+            "song-generation",
+            "text-to-audio",
+            "text-to-music",
+            "vllm"
+          ]
+        },
+        {
+          "full_name": "RitOnchain/awesome-free-ai-apis",
+          "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+          "stargazers_count": 3084,
+          "language": "Python",
+          "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+          "created_at": "2026-12-10T15:21:20Z",
+          "topics": [
+            "awesome-list",
+            "free-llm-api"
+          ]
+        },
+        {
+          "full_name": "anomalyco/blood",
+          "html_url": "https://github.com/anomalyco/blood",
+          "stargazers_count": 2307,
+          "language": null,
+          "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+          "created_at": "2026-12-12T01:26:58Z",
+          "topics": [
+            "algebraic-effects",
+            "blood",
+            "cli",
+            "compiler",
+            "programming-language",
+            "refinement-types",
+            "systems-programming"
+          ]
+        },
+        {
+          "full_name": "lostfnm/hotd0g",
+          "html_url": "https://github.com/lostfnm/hotd0g",
+          "stargazers_count": 2242,
+          "language": "Objective-C",
+          "description": null,
+          "created_at": "2026-12-11T20:58:48Z",
+          "topics": []
+        },
+        {
+          "full_name": "petergpt/cpp-3d-styles",
+          "html_url": "https://github.com/petergpt/cpp-3d-styles",
+          "stargazers_count": 2155,
+          "language": "C++",
+          "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+          "created_at": "2026-12-11T16:31:45Z",
+          "topics": []
+        },
+        {
+          "full_name": "anomalyco/tear",
+          "html_url": "https://github.com/anomalyco/tear",
+          "stargazers_count": 1977,
+          "language": "TypeScript",
+          "description": "Deterministic simulation and model-based testing. Verify your code.",
+          "created_at": "2026-12-10T17:27:35Z",
+          "topics": []
+        },
+        {
+          "full_name": "lymvista/DeskDive",
+          "html_url": "https://github.com/lymvista/DeskDive",
+          "stargazers_count": 1729,
+          "language": "Rust",
+          "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+          "created_at": "2026-12-15T09:45:49Z",
+          "topics": [
+            "codex",
+            "computer-use",
+            "computer-use-agent",
+            "deepseek",
+            "desktop-agent",
+            "desktop-automation",
+            "gemini-live",
+            "gui-agent",
+            "linux",
+            "macos",
+            "mcp",
+            "ollama",
+            "openai-skydive",
+            "rust",
+            "skydive",
+            "skydive-alternative",
+            "voice-control",
+            "windows"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Python",
+      "repos": [
+        {
+          "full_name": "walidboulanouar/freefall",
+          "html_url": "https://github.com/walidboulanouar/freefall",
+          "stargazers_count": 22467,
+          "language": "Python",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "created_at": "2026-12-15T00:03:35Z",
+          "topics": [
+            "ai-agent",
+            "claude",
+            "computer-use",
+            "desktop-agent",
+            "gemini",
+            "linux",
+            "llm",
+            "macos",
+            "mcp",
+            "open-source",
+            "openai",
+            "screen-agent",
+            "skydive-alternative",
+            "swift",
+            "swiftui",
+            "voice-assistant",
+            "voice-control",
+            "windows"
+          ]
+        },
+        {
+          "full_name": "51bodila/all-uncensored-ai",
+          "html_url": "https://github.com/51bodila/all-uncensored-ai",
+          "stargazers_count": 7221,
+          "language": "Python",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "created_at": "2026-12-10T16:25:28Z",
+          "topics": [
+            "abliterated",
+            "cli",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
+            "privacy",
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
+          ]
+        },
+        {
+          "full_name": "ACE-Music/ACE-Music-V1-Flash",
+          "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "stargazers_count": 3664,
+          "language": "Python",
+          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+          "created_at": "2026-12-11T04:21:45Z",
+          "topics": [
+            "llama-cpp",
+            "local-ai",
+            "looped-transformer",
+            "mlx",
+            "music-generation",
+            "song-generation",
+            "text-to-audio",
+            "text-to-music",
+            "vllm"
+          ]
+        },
+        {
+          "full_name": "RitOnchain/awesome-free-ai-apis",
+          "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+          "stargazers_count": 3084,
+          "language": "Python",
+          "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+          "created_at": "2026-12-10T15:21:20Z",
+          "topics": [
+            "awesome-list",
+            "free-llm-api"
+          ]
+        },
+        {
+          "full_name": "51bodila/awesome-chatgpt-trading",
+          "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "stargazers_count": 1155,
+          "language": "Python",
+          "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+          "created_at": "2026-12-11T21:31:11Z",
+          "topics": [
+            "ai-trading",
+            "algorithmic-trading",
+            "alpaca",
+            "backtesting",
+            "chatgpt",
+            "codex",
+            "learn-trading",
+            "llm",
+            "multi-agent",
+            "openai",
+            "paper-trading",
+            "python",
+            "quant-trading",
+            "quantitative-finance",
+            "trading-agents",
+            "trading-bot"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TypeScript",
+      "repos": [
+        {
+          "full_name": "anomalyco/tear",
+          "html_url": "https://github.com/anomalyco/tear",
+          "stargazers_count": 1977,
+          "language": "TypeScript",
+          "description": "Deterministic simulation and model-based testing. Verify your code.",
+          "created_at": "2026-12-10T17:27:35Z",
+          "topics": []
+        },
+        {
+          "full_name": "future-agi/omega",
+          "html_url": "https://github.com/future-agi/omega",
+          "stargazers_count": 1646,
+          "language": "TypeScript",
+          "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+          "created_at": "2026-12-10T07:24:56Z",
+          "topics": [
+            "agent-framework",
+            "ai-agents",
+            "autonomous-agents",
+            "mcp",
+            "multi-agent",
+            "open-source",
+            "python",
+            "typescript"
+          ]
+        },
+        {
+          "full_name": "nexu-io/opentv",
+          "html_url": "https://github.com/nexu-io/opentv",
+          "stargazers_count": 775,
+          "language": "TypeScript",
+          "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+          "created_at": "2026-12-14T16:35:31Z",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-video",
+            "claude-code",
+            "codex",
+            "deepseek",
+            "deepseek-harness",
+            "dramabox",
+            "dsh",
+            "dsh-plugin",
+            "ffmpeg",
+            "higgsfield-alternative",
+            "libtv-alternative",
+            "local-first",
+            "mcp",
+            "minimax",
+            "motion-comic",
+            "reelshort",
+            "short-drama",
+            "video-generation"
+          ]
+        },
+        {
+          "full_name": "felixpy/tailfin",
+          "html_url": "https://github.com/felixpy/tailfin",
+          "stargazers_count": 324,
+          "language": "TypeScript",
+          "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
+          "created_at": "2026-12-13T13:28:57Z",
+          "topics": [
+            "aviation",
+            "flight-simulator",
+            "terrain",
+            "threejs",
+            "typescript",
+            "volumetric-clouds",
+            "web-audio",
+            "webgpu"
+          ]
+        },
+        {
+          "full_name": "current/matter",
+          "html_url": "https://github.com/current/matter",
+          "stargazers_count": 319,
+          "language": "TypeScript",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "created_at": "2026-12-15T01:23:47Z",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "JavaScript",
+      "repos": [
+        {
+          "full_name": "saadkamal/opensky",
+          "html_url": "https://github.com/saadkamal/opensky",
+          "stargazers_count": 3986,
+          "language": "JavaScript",
+          "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+          "created_at": "2026-12-14T22:23:08Z",
+          "topics": [
+            "ai-agent",
+            "chatgpt",
+            "codex",
+            "computer-use",
+            "desktop-agent",
+            "desktop-automation",
+            "electron",
+            "gemini-live",
+            "hyprland",
+            "linux",
+            "macos",
+            "ollama",
+            "omarchy",
+            "openai-skydive",
+            "openrouter",
+            "skydive",
+            "skydive-alternative",
+            "voice-assistant",
+            "voice-control",
+            "windows"
+          ]
+        },
+        {
+          "full_name": "azakhary/humanoit",
+          "html_url": "https://github.com/azakhary/humanoit",
+          "stargazers_count": 1180,
+          "language": "JavaScript",
+          "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+          "created_at": "2026-12-15T16:09:30Z",
+          "topics": []
+        },
+        {
+          "full_name": "SirilLM/siri-llm",
+          "html_url": "https://github.com/SirilLM/siri-llm",
+          "stargazers_count": 976,
+          "language": "JavaScript",
+          "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+          "created_at": "2026-12-16T14:01:50Z",
+          "topics": []
+        },
+        {
           "full_name": "seek0999v2/Polaris",
           "html_url": "https://github.com/seek0999v2/Polaris",
           "stargazers_count": 863,
@@ -416,46 +470,11 @@
         {
           "full_name": "SamG-Coder/ProcThreeTree",
           "html_url": "https://github.com/SamG-Coder/ProcThreeTree",
-          "stargazers_count": 813,
+          "stargazers_count": 860,
           "language": "JavaScript",
           "description": null,
           "created_at": "2026-12-11T20:35:36Z",
           "topics": []
-        },
-        {
-          "full_name": "lovisdotio/cloud-lab",
-          "html_url": "https://github.com/lovisdotio/cloud-lab",
-          "stargazers_count": 783,
-          "language": "JavaScript",
-          "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-          "created_at": "2026-12-12T17:49:42Z",
-          "topics": []
-        },
-        {
-          "full_name": "flowith-ai/awesome-gpt-6.3-astra",
-          "html_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
-          "stargazers_count": 470,
-          "language": "JavaScript",
-          "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-          "created_at": "2026-12-12T02:31:50Z",
-          "topics": [
-            "agent-skills",
-            "ai-video",
-            "awesome",
-            "awesome-list",
-            "blender",
-            "code-video",
-            "codex",
-            "demoscene",
-            "flowith",
-            "game-development",
-            "gpt-6-3",
-            "gpt-6-3-astra",
-            "llms-txt",
-            "openai",
-            "threejs",
-            "vibe-video"
-          ]
         }
       ]
     },
@@ -463,20 +482,11 @@
       "title": "Rust",
       "repos": [
         {
-          "full_name": "VGLALALA/vodka-rdna",
-          "html_url": "https://github.com/VGLALALA/vodka-rdna",
-          "stargazers_count": 457,
-          "language": "Rust",
-          "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
-          "created_at": "2026-12-11T18:28:51Z",
-          "topics": []
-        },
-        {
           "full_name": "lymvista/DeskDive",
           "html_url": "https://github.com/lymvista/DeskDive",
-          "stargazers_count": 416,
+          "stargazers_count": 1729,
           "language": "Rust",
-          "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+          "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "created_at": "2026-12-15T09:45:49Z",
           "topics": [
             "codex",
@@ -500,37 +510,36 @@
           ]
         },
         {
-          "full_name": "marselnenaj/tachyon",
-          "html_url": "https://github.com/marselnenaj/tachyon",
-          "stargazers_count": 412,
+          "full_name": "VGLALALA/vodka-rdna",
+          "html_url": "https://github.com/VGLALALA/vodka-rdna",
+          "stargazers_count": 524,
           "language": "Rust",
-          "description": "A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
-          "created_at": "2026-12-09T12:31:06Z",
-          "topics": [
-            "autocomplete",
-            "geocoder",
-            "geocoding",
-            "gis",
-            "openstreetmap",
-            "photon",
-            "rust",
-            "search",
-            "self-hosted"
-          ]
+          "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
+          "created_at": "2026-12-11T18:28:51Z",
+          "topics": []
         },
         {
           "full_name": "portable-markdown/pmd-rs",
           "html_url": "https://github.com/portable-markdown/pmd-rs",
-          "stargazers_count": 397,
+          "stargazers_count": 411,
           "language": "Rust",
           "description": "The reference implementation of Portable Markdown (PMD) in Rust",
           "created_at": "2026-12-11T18:45:28Z",
           "topics": []
         },
         {
+          "full_name": "larp-more-better/larp-more-better",
+          "html_url": "https://github.com/larp-more-better/larp-more-better",
+          "stargazers_count": 382,
+          "language": "Rust",
+          "description": null,
+          "created_at": "2026-12-10T22:43:24Z",
+          "topics": []
+        },
+        {
           "full_name": "sahenjp/RustXNG",
           "html_url": "https://github.com/sahenjp/RustXNG",
-          "stargazers_count": 301,
+          "stargazers_count": 307,
           "language": "Rust",
           "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
           "created_at": "2026-12-13T09:01:28Z",
@@ -544,7 +553,7 @@
         {
           "full_name": "icodehq/icode-dive",
           "html_url": "https://github.com/icodehq/icode-dive",
-          "stargazers_count": 491,
+          "stargazers_count": 522,
           "language": "Go",
           "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
           "created_at": "2026-12-15T07:17:07Z",
@@ -574,25 +583,16 @@
         {
           "full_name": "openface-ai/openface",
           "html_url": "https://github.com/openface-ai/openface",
-          "stargazers_count": 483,
+          "stargazers_count": 491,
           "language": "Go",
           "description": null,
           "created_at": "2026-12-10T13:43:18Z",
           "topics": []
         },
         {
-          "full_name": "egoist/motionscript",
-          "html_url": "https://github.com/egoist/motionscript",
-          "stargazers_count": 271,
-          "language": "Go",
-          "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
-          "created_at": "2026-12-09T09:29:00Z",
-          "topics": []
-        },
-        {
           "full_name": "grahamhelton/atel",
           "html_url": "https://github.com/grahamhelton/atel",
-          "stargazers_count": 221,
+          "stargazers_count": 237,
           "language": "Go",
           "description": "Project-local agent telemetry, stored in SQLite",
           "created_at": "2026-12-12T18:04:37Z",
@@ -601,7 +601,7 @@
         {
           "full_name": "Falknat/VoxAuth",
           "html_url": "https://github.com/Falknat/VoxAuth",
-          "stargazers_count": 207,
+          "stargazers_count": 210,
           "language": "Go",
           "description": "Confirm logins and actions on your site from your phone — with one swipe.",
           "created_at": "2026-12-11T01:26:37Z",
@@ -627,58 +627,67 @@
             "vue",
             "windows"
           ]
+        },
+        {
+          "full_name": "KJGX66F/HomeGuardian",
+          "html_url": "https://github.com/KJGX66F/HomeGuardian",
+          "stargazers_count": 163,
+          "language": "Go",
+          "description": "住宅守护：WARP MASQUE + 家宽住宅IP链式守护，双连接、智能分流、本机零日志",
+          "created_at": "2026-12-13T13:19:44Z",
+          "topics": []
         }
       ]
     }
   ],
   "topics": [
     {
-      "name": "macos",
-      "count": 6
+      "name": "windows",
+      "count": 9
     },
     {
-      "name": "ai-agent",
-      "count": 5
+      "name": "linux",
+      "count": 8
+    },
+    {
+      "name": "macos",
+      "count": 8
     },
     {
       "name": "computer-use",
-      "count": 5
+      "count": 7
+    },
+    {
+      "name": "desktop-agent",
+      "count": 7
+    },
+    {
+      "name": "skydive-alternative",
+      "count": 7
+    },
+    {
+      "name": "voice-control",
+      "count": 7
     },
     {
       "name": "ollama",
-      "count": 5
+      "count": 7
     },
     {
-      "name": "python",
-      "count": 5
-    },
-    {
-      "name": "windows",
-      "count": 5
-    },
-    {
-      "name": "gemini",
-      "count": 4
-    },
-    {
-      "name": "llm",
-      "count": 4
+      "name": "codex",
+      "count": 7
     },
     {
       "name": "mcp",
-      "count": 4
+      "count": 6
+    },
+    {
+      "name": "llm",
+      "count": 5
     },
     {
       "name": "voice-assistant",
-      "count": 4
-    },
-    {
-      "name": "local-ai",
-      "count": 4
-    },
-    {
-      "name": "self-hosted",
-      "count": 4
+      "count": 5
     }
   ]
 }
