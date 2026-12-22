@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 11:29 UTC",
+  "generated_at": "2026-12-22 10:58 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -9,7 +9,7 @@
         {
           "full_name": "walidboulanouar/freefall",
           "html_url": "https://github.com/walidboulanouar/freefall",
-          "stargazers_count": 37449,
+          "stargazers_count": 39339,
           "language": "Python",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "created_at": "2026-12-15T00:03:35Z",
@@ -37,7 +37,7 @@
         {
           "full_name": "anthropics/rattle",
           "html_url": "https://github.com/anthropics/rattle",
-          "stargazers_count": 27817,
+          "stargazers_count": 30751,
           "language": "Rust",
           "description": null,
           "created_at": "2026-12-17T15:10:54Z",
@@ -46,7 +46,7 @@
         {
           "full_name": "the-shop/mitnc",
           "html_url": "https://github.com/the-shop/mitnc",
-          "stargazers_count": 17380,
+          "stargazers_count": 20939,
           "language": null,
           "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "created_at": "2026-12-19T13:24:49Z",
@@ -55,46 +55,16 @@
         {
           "full_name": "jonathanmuller/NoModem",
           "html_url": "https://github.com/jonathanmuller/NoModem",
-          "stargazers_count": 8561,
+          "stargazers_count": 10138,
           "language": "C",
           "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
           "created_at": "2026-12-17T08:51:46Z",
           "topics": []
         },
         {
-          "full_name": "saadkamal/opensky",
-          "html_url": "https://github.com/saadkamal/opensky",
-          "stargazers_count": 6844,
-          "language": "JavaScript",
-          "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "created_at": "2026-12-14T22:23:08Z",
-          "topics": [
-            "ai-agent",
-            "chatgpt",
-            "codex",
-            "computer-use",
-            "desktop-agent",
-            "desktop-automation",
-            "electron",
-            "gemini-live",
-            "hyprland",
-            "linux",
-            "macos",
-            "ollama",
-            "omarchy",
-            "openai-skydive",
-            "openrouter",
-            "skydive",
-            "skydive-alternative",
-            "voice-assistant",
-            "voice-control",
-            "windows"
-          ]
-        },
-        {
           "full_name": "azakhary/humanoit",
           "html_url": "https://github.com/azakhary/humanoit",
-          "stargazers_count": 5862,
+          "stargazers_count": 6531,
           "language": "JavaScript",
           "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
           "created_at": "2026-12-15T16:09:30Z",
@@ -103,7 +73,7 @@
         {
           "full_name": "lymvista/DeskDive",
           "html_url": "https://github.com/lymvista/DeskDive",
-          "stargazers_count": 4734,
+          "stargazers_count": 5110,
           "language": "Rust",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "created_at": "2026-12-15T09:45:49Z",
@@ -129,11 +99,20 @@
           ]
         },
         {
+          "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "html_url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "stargazers_count": 3133,
+          "language": "C++",
+          "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+          "created_at": "2026-12-16T14:12:21Z",
+          "topics": []
+        },
+        {
           "full_name": "Bndrwe/bob",
           "html_url": "https://github.com/Bndrwe/bob",
-          "stargazers_count": 2632,
+          "stargazers_count": 2930,
           "language": "Python",
-          "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+          "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
           "created_at": "2026-12-18T20:56:48Z",
           "topics": [
             "3d",
@@ -151,7 +130,7 @@
         {
           "full_name": "SirilLM/siri-llm",
           "html_url": "https://github.com/SirilLM/siri-llm",
-          "stargazers_count": 2456,
+          "stargazers_count": 2577,
           "language": "JavaScript",
           "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
           "created_at": "2026-12-16T14:01:50Z",
@@ -160,7 +139,7 @@
         {
           "full_name": "emberian/swarmholler",
           "html_url": "https://github.com/emberian/swarmholler",
-          "stargazers_count": 2174,
+          "stargazers_count": 2347,
           "language": "Python",
           "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
           "created_at": "2026-12-16T21:24:57Z",
@@ -174,7 +153,7 @@
         {
           "full_name": "walidboulanouar/freefall",
           "html_url": "https://github.com/walidboulanouar/freefall",
-          "stargazers_count": 37449,
+          "stargazers_count": 39339,
           "language": "Python",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "created_at": "2026-12-15T00:03:35Z",
@@ -202,9 +181,9 @@
         {
           "full_name": "Bndrwe/bob",
           "html_url": "https://github.com/Bndrwe/bob",
-          "stargazers_count": 2632,
+          "stargazers_count": 2930,
           "language": "Python",
-          "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+          "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
           "created_at": "2026-12-18T20:56:48Z",
           "topics": [
             "3d",
@@ -222,36 +201,50 @@
         {
           "full_name": "emberian/swarmholler",
           "html_url": "https://github.com/emberian/swarmholler",
-          "stargazers_count": 2174,
+          "stargazers_count": 2347,
           "language": "Python",
           "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
           "created_at": "2026-12-16T21:24:57Z",
           "topics": []
         },
         {
+          "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+          "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+          "stargazers_count": 2228,
+          "language": "Python",
+          "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+          "created_at": "2026-12-17T18:51:24Z",
+          "topics": [
+            "ai-futa-generator",
+            "ai-futanari-generator",
+            "ai-girl",
+            "ai-waifu",
+            "aigirl",
+            "anime-downloader",
+            "anime-streaming",
+            "anime-tv",
+            "chatbots",
+            "desnude-ia",
+            "free-video-generator",
+            "gogoanime",
+            "hanime-api",
+            "manga",
+            "mangareader",
+            "qwen-uncensored",
+            "rule34",
+            "rule34xxx",
+            "uncensored-ai-chat",
+            "xxx"
+          ]
+        },
+        {
           "full_name": "khanhduytran0/3uFPSync",
           "html_url": "https://github.com/khanhduytran0/3uFPSync",
-          "stargazers_count": 1837,
+          "stargazers_count": 2020,
           "language": "Python",
           "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
           "created_at": "2026-12-19T10:07:18Z",
           "topics": []
-        },
-        {
-          "full_name": "TiElixir/blender-anything",
-          "html_url": "https://github.com/TiElixir/blender-anything",
-          "stargazers_count": 1743,
-          "language": "Python",
-          "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-          "created_at": "2026-12-16T12:56:18Z",
-          "topics": [
-            "3d-reconstruction",
-            "agent-skills",
-            "blender",
-            "camera-tracking",
-            "claude-code",
-            "python"
-          ]
         }
       ]
     },
@@ -259,39 +252,9 @@
       "title": "TypeScript",
       "repos": [
         {
-          "full_name": "nexu-io/opentv",
-          "html_url": "https://github.com/nexu-io/opentv",
-          "stargazers_count": 1914,
-          "language": "TypeScript",
-          "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-          "created_at": "2026-12-14T16:35:31Z",
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "ai-video",
-            "claude-code",
-            "codex",
-            "deepseek",
-            "deepseek-harness",
-            "dramabox",
-            "dsh",
-            "dsh-plugin",
-            "ffmpeg",
-            "higgsfield-alternative",
-            "libtv-alternative",
-            "local-first",
-            "mcp",
-            "minimax",
-            "motion-comic",
-            "reelshort",
-            "short-drama",
-            "video-generation"
-          ]
-        },
-        {
           "full_name": "Sudhendra/pretrain-index",
           "html_url": "https://github.com/Sudhendra/pretrain-index",
-          "stargazers_count": 1412,
+          "stargazers_count": 1704,
           "language": "TypeScript",
           "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "created_at": "2026-12-19T21:14:14Z",
@@ -311,7 +274,7 @@
         {
           "full_name": "xuliang2024/lowb",
           "html_url": "https://github.com/xuliang2024/lowb",
-          "stargazers_count": 877,
+          "stargazers_count": 956,
           "language": "TypeScript",
           "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
           "created_at": "2026-12-16T14:46:24Z",
@@ -339,32 +302,37 @@
           ]
         },
         {
-          "full_name": "A7s-AI/a7s-builder",
-          "html_url": "https://github.com/A7s-AI/a7s-builder",
-          "stargazers_count": 739,
-          "language": "TypeScript",
-          "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-          "created_at": "2026-12-14T15:33:41Z",
-          "topics": [
-            "ai-agents",
-            "claude-code",
-            "cloudflare-d1",
-            "cloudflare-workers",
-            "codex",
-            "mcp",
-            "saas-starter",
-            "tanstack-start",
-            "typescript",
-            "vibe-coding"
-          ]
-        },
-        {
           "full_name": "wesbos/freshbos",
           "html_url": "https://github.com/wesbos/freshbos",
-          "stargazers_count": 412,
+          "stargazers_count": 422,
           "language": "TypeScript",
           "description": "Self-hosted invoicing and accounting software for Freshbooks refugees ",
           "created_at": "2026-12-16T19:32:11Z",
+          "topics": []
+        },
+        {
+          "full_name": "3merillon/mote",
+          "html_url": "https://github.com/3merillon/mote",
+          "stargazers_count": 349,
+          "language": "TypeScript",
+          "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+          "created_at": "2026-12-19T16:39:24Z",
+          "topics": [
+            "gaussian-splatting",
+            "procedural-generation",
+            "terrain-rendering",
+            "typescript",
+            "webgpu",
+            "wgsl"
+          ]
+        },
+        {
+          "full_name": "current/matter",
+          "html_url": "https://github.com/current/matter",
+          "stargazers_count": 332,
+          "language": "TypeScript",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "created_at": "2026-12-15T01:23:47Z",
           "topics": []
         }
       ]
@@ -373,39 +341,9 @@
       "title": "JavaScript",
       "repos": [
         {
-          "full_name": "saadkamal/opensky",
-          "html_url": "https://github.com/saadkamal/opensky",
-          "stargazers_count": 6844,
-          "language": "JavaScript",
-          "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "created_at": "2026-12-14T22:23:08Z",
-          "topics": [
-            "ai-agent",
-            "chatgpt",
-            "codex",
-            "computer-use",
-            "desktop-agent",
-            "desktop-automation",
-            "electron",
-            "gemini-live",
-            "hyprland",
-            "linux",
-            "macos",
-            "ollama",
-            "omarchy",
-            "openai-skydive",
-            "openrouter",
-            "skydive",
-            "skydive-alternative",
-            "voice-assistant",
-            "voice-control",
-            "windows"
-          ]
-        },
-        {
           "full_name": "azakhary/humanoit",
           "html_url": "https://github.com/azakhary/humanoit",
-          "stargazers_count": 5862,
+          "stargazers_count": 6531,
           "language": "JavaScript",
           "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
           "created_at": "2026-12-15T16:09:30Z",
@@ -414,16 +352,25 @@
         {
           "full_name": "SirilLM/siri-llm",
           "html_url": "https://github.com/SirilLM/siri-llm",
-          "stargazers_count": 2456,
+          "stargazers_count": 2577,
           "language": "JavaScript",
           "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
           "created_at": "2026-12-16T14:01:50Z",
           "topics": []
         },
         {
+          "full_name": "jd-opensource/AnyDive",
+          "html_url": "https://github.com/jd-opensource/AnyDive",
+          "stargazers_count": 714,
+          "language": "JavaScript",
+          "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+          "created_at": "2026-12-17T05:47:05Z",
+          "topics": []
+        },
+        {
           "full_name": "Valen-Team/open-skydive",
           "html_url": "https://github.com/Valen-Team/open-skydive",
-          "stargazers_count": 535,
+          "stargazers_count": 589,
           "language": "JavaScript",
           "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
           "created_at": "2026-12-15T05:01:15Z",
@@ -449,31 +396,29 @@
           ]
         },
         {
-          "full_name": "ZSeven-W/craft-flow",
-          "html_url": "https://github.com/ZSeven-W/craft-flow",
-          "stargazers_count": 451,
+          "full_name": "AryaBandhu/jiwa",
+          "html_url": "https://github.com/AryaBandhu/jiwa",
+          "stargazers_count": 422,
           "language": "JavaScript",
-          "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
-          "created_at": "2026-12-14T08:46:08Z",
+          "description": "Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.",
+          "created_at": "2026-12-17T15:25:17Z",
           "topics": [
-            "ai-native",
-            "ai-video",
-            "antigravity",
-            "creative-studio",
-            "flow-music",
-            "gemini",
-            "google-antigravity",
-            "google-flow",
-            "image-generation",
-            "lyria-4",
-            "mcp",
-            "mcp-app",
-            "mcp-server",
-            "music-generation",
-            "open-source",
-            "svg-editor",
-            "video-editing",
-            "video-generation"
+            "accessibility",
+            "ai-agent",
+            "computer-use",
+            "desktop-automation",
+            "electron",
+            "gemini-live",
+            "hands-free",
+            "hindi",
+            "hinglish",
+            "jiwa",
+            "macos",
+            "openai",
+            "skydive-alternative",
+            "voice-assistant",
+            "voice-control",
+            "windows"
           ]
         }
       ]
@@ -484,7 +429,7 @@
         {
           "full_name": "anthropics/rattle",
           "html_url": "https://github.com/anthropics/rattle",
-          "stargazers_count": 27818,
+          "stargazers_count": 30751,
           "language": "Rust",
           "description": null,
           "created_at": "2026-12-17T15:10:54Z",
@@ -493,7 +438,7 @@
         {
           "full_name": "lymvista/DeskDive",
           "html_url": "https://github.com/lymvista/DeskDive",
-          "stargazers_count": 4734,
+          "stargazers_count": 5110,
           "language": "Rust",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "created_at": "2026-12-15T09:45:49Z",
@@ -519,93 +464,60 @@
           ]
         },
         {
-          "full_name": "rustyardorg/rustyard",
-          "html_url": "https://github.com/rustyardorg/rustyard",
-          "stargazers_count": 965,
+          "full_name": "openai/jillclimb",
+          "html_url": "https://github.com/openai/jillclimb",
+          "stargazers_count": 677,
           "language": "Rust",
-          "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-          "created_at": "2026-12-14T13:17:13Z",
+          "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+          "created_at": "2026-12-16T23:25:31Z",
+          "topics": []
+        },
+        {
+          "full_name": "qybaihe/skyphone",
+          "html_url": "https://github.com/qybaihe/skyphone",
+          "stargazers_count": 640,
+          "language": "Rust",
+          "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+          "created_at": "2026-12-20T16:38:28Z",
           "topics": [
-            "ai-agents",
-            "app-store",
+            "adb",
+            "ai-agent",
+            "android",
+            "chatgpt",
             "cli",
-            "cross-platform",
+            "computer-use",
             "desktop-app",
-            "developer-tools",
-            "iced",
-            "linux",
-            "macos",
+            "ios",
             "mcp",
-            "mcp-server",
-            "model-context-protocol",
-            "openapi",
-            "package-manager",
-            "registry",
-            "rest-api",
             "rust",
-            "rust-alternatives",
-            "rust-apps",
+            "scrcpy",
+            "skydive",
+            "tauri",
+            "voice-control",
+            "webrtc"
+          ]
+        },
+        {
+          "full_name": "Piwqust/BoltTorrent",
+          "html_url": "https://github.com/Piwqust/BoltTorrent",
+          "stargazers_count": 450,
+          "language": "Rust",
+          "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.",
+          "created_at": "2026-12-16T04:40:11Z",
+          "topics": [
+            "bittorrent",
+            "bittorrent-v2",
+            "desktop-app",
+            "gpui",
+            "i2p",
+            "kill-switch",
+            "qbittorrent",
+            "rust",
+            "seeding",
+            "torrent",
+            "torrent-client",
+            "vpn",
             "windows"
-          ]
-        },
-        {
-          "full_name": "Web-lake/clo-enterprise-2026",
-          "html_url": "https://github.com/Web-lake/clo-enterprise-2026",
-          "stargazers_count": 412,
-          "language": "Rust",
-          "description": "Clo Enterprise 2026 is an enterprise document management suite for Windows. Supports audit trails, role-based permissions and PDF export.",
-          "created_at": "2026-12-15T22:16:56Z",
-          "topics": [
-            "cdn",
-            "clo",
-            "clo-2026",
-            "clo-2026-desktop",
-            "clo-2026-review",
-            "clo-2026-tutorial",
-            "clo-enterprise-2026",
-            "clo-enterprise-2026-demo",
-            "clo-enterprise-installation",
-            "clo-pro-2026",
-            "clo3d-enterprise-2026",
-            "cloudflare",
-            "cloudflare-workers",
-            "coregold",
-            "enterprise",
-            "google",
-            "nacos",
-            "vcc",
-            "visa",
-            "windows-app"
-          ]
-        },
-        {
-          "full_name": "sarika-app/audio-imperia-nucleus-lite",
-          "html_url": "https://github.com/sarika-app/audio-imperia-nucleus-lite",
-          "stargazers_count": 401,
-          "language": "Rust",
-          "description": "Audio Imperia Nucleus Lite; orchestral sample library for the Windows desktop; compact string, brass and woodwind sections, cinematic percussion and hybrid textures. Film and game composers.",
-          "created_at": "2026-12-15T22:53:35Z",
-          "topics": [
-            "audio",
-            "audio-imperia",
-            "audio-imperia-areia-review",
-            "audio-imperia-decimator-tutorial",
-            "audio-imperia-jaeger-2026",
-            "audio-imperia-nucleus",
-            "audio-imperia-nucleus-2026",
-            "audio-imperia-nucleus-lite",
-            "audio-imperia-nucleus-review",
-            "audio-imperia-nucleus-tutorial",
-            "audio-processing",
-            "imperia-nucleus",
-            "mac",
-            "midi",
-            "music",
-            "nucleus-lite",
-            "pytorch",
-            "sampler",
-            "speech",
-            "vst"
           ]
         }
       ]
@@ -616,7 +528,7 @@
         {
           "full_name": "web-casa/divemakeup",
           "html_url": "https://github.com/web-casa/divemakeup",
-          "stargazers_count": 1246,
+          "stargazers_count": 1329,
           "language": "Go",
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
           "created_at": "2026-12-17T04:27:51Z",
@@ -646,7 +558,7 @@
         {
           "full_name": "icodehq/icode-dive",
           "html_url": "https://github.com/icodehq/icode-dive",
-          "stargazers_count": 575,
+          "stargazers_count": 602,
           "language": "Go",
           "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
           "created_at": "2026-12-15T07:17:07Z",
@@ -676,7 +588,7 @@
         {
           "full_name": "manifold-security/chicane",
           "html_url": "https://github.com/manifold-security/chicane",
-          "stargazers_count": 179,
+          "stargazers_count": 207,
           "language": "Go",
           "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
           "created_at": "2026-12-17T10:51:39Z",
@@ -691,6 +603,15 @@
           ]
         },
         {
+          "full_name": "ThreeDotsLabs/bento",
+          "html_url": "https://github.com/ThreeDotsLabs/bento",
+          "stargazers_count": 107,
+          "language": "Go",
+          "description": "An agent multiplexer and a full IDE in one window",
+          "created_at": "2026-12-17T16:37:42Z",
+          "topics": []
+        },
+        {
           "full_name": "rtgdgh/Terraform-Provider-K8sconnect",
           "html_url": "https://github.com/rtgdgh/Terraform-Provider-K8sconnect",
           "stargazers_count": 95,
@@ -701,51 +622,30 @@
             "kubernetes",
             "terraform"
           ]
-        },
-        {
-          "full_name": "x500x/local-mcp-go",
-          "html_url": "https://github.com/x500x/local-mcp-go",
-          "stargazers_count": 71,
-          "language": "Go",
-          "description": "ssesweb/local-mcp 的纯 Go 语言二改版（零 CGo 单二进制、跨平台桌面控制、公网隧道与极简 Web 管理台，Apache-2.0）",
-          "created_at": "2026-12-14T04:01:25Z",
-          "topics": []
         }
       ]
     }
   ],
   "topics": [
     {
-      "name": "mcp",
-      "count": 12
-    },
-    {
-      "name": "linux",
-      "count": 10
-    },
-    {
-      "name": "macos",
-      "count": 10
-    },
-    {
-      "name": "windows",
-      "count": 10
-    },
-    {
       "name": "computer-use",
       "count": 9
     },
     {
-      "name": "desktop-agent",
+      "name": "mcp",
       "count": 9
+    },
+    {
+      "name": "windows",
+      "count": 9
+    },
+    {
+      "name": "macos",
+      "count": 8
     },
     {
       "name": "skydive-alternative",
-      "count": 9
-    },
-    {
-      "name": "codex",
-      "count": 9
+      "count": 8
     },
     {
       "name": "voice-control",
@@ -756,12 +656,24 @@
       "count": 7
     },
     {
-      "name": "voice-assistant",
+      "name": "desktop-agent",
       "count": 7
     },
     {
-      "name": "openai-skydive",
+      "name": "linux",
       "count": 7
+    },
+    {
+      "name": "voice-assistant",
+      "count": 6
+    },
+    {
+      "name": "skydive",
+      "count": 6
+    },
+    {
+      "name": "codex",
+      "count": 5
     }
   ]
 }
