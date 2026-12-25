@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 11:09 UTC",
+  "generated_at": "2026-12-25 11:19 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -7,36 +7,18 @@
       "title": "Overall",
       "repos": [
         {
-          "full_name": "anthropics/rattle",
-          "html_url": "https://github.com/anthropics/rattle",
-          "stargazers_count": 32694,
-          "language": "Rust",
-          "description": null,
-          "created_at": "2026-12-17T15:10:54Z",
-          "topics": []
-        },
-        {
           "full_name": "the-shop/mitnc",
           "html_url": "https://github.com/the-shop/mitnc",
-          "stargazers_count": 23822,
+          "stargazers_count": 24488,
           "language": null,
           "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "created_at": "2026-12-19T13:24:49Z",
           "topics": []
         },
         {
-          "full_name": "jonathanmuller/NoModem",
-          "html_url": "https://github.com/jonathanmuller/NoModem",
-          "stargazers_count": 11141,
-          "language": "C",
-          "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-          "created_at": "2026-12-17T08:51:46Z",
-          "topics": []
-        },
-        {
           "full_name": "21ar/open-ui",
           "html_url": "https://github.com/21ar/open-ui",
-          "stargazers_count": 3949,
+          "stargazers_count": 4426,
           "language": "Python",
           "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
           "created_at": "2026-12-21T06:15:06Z",
@@ -45,9 +27,9 @@
         {
           "full_name": "Bndrwe/bob",
           "html_url": "https://github.com/Bndrwe/bob",
-          "stargazers_count": 3659,
+          "stargazers_count": 3981,
           "language": "Python",
-          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
           "created_at": "2026-12-18T20:56:48Z",
           "topics": [
             "3d",
@@ -63,66 +45,60 @@
           ]
         },
         {
-          "full_name": "Taichu-AI/ZDTaichu5.1-4B",
-          "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "stargazers_count": 2519,
-          "language": "Python",
-          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-          "created_at": "2026-12-18T15:11:56Z",
+          "full_name": "yetone/alma",
+          "html_url": "https://github.com/yetone/alma",
+          "stargazers_count": 3408,
+          "language": "Go",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "created_at": "2026-12-24T12:09:19Z",
           "topics": []
         },
         {
           "full_name": "PycKamil/skyfall",
           "html_url": "https://github.com/PycKamil/skyfall",
-          "stargazers_count": 2364,
+          "stargazers_count": 2819,
           "language": "Swift",
           "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
           "created_at": "2026-12-19T22:45:06Z",
           "topics": []
         },
         {
+          "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+          "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+          "stargazers_count": 2529,
+          "language": "Python",
+          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+          "created_at": "2026-12-18T15:11:56Z",
+          "topics": []
+        },
+        {
+          "full_name": "cvhris144/uncensored-ai-photo-video-generators",
+          "html_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+          "stargazers_count": 2317,
+          "language": null,
+          "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+          "created_at": "2026-12-24T08:25:57Z",
+          "topics": [
+            "ai-chatbot",
+            "ai-girlfriend",
+            "ai-girlfriend-chatbot",
+            "chatbots",
+            "uncensored-ai-image-video-generator"
+          ]
+        },
+        {
           "full_name": "khanhduytran0/3uFPSync",
           "html_url": "https://github.com/khanhduytran0/3uFPSync",
-          "stargazers_count": 2126,
+          "stargazers_count": 2171,
           "language": "Python",
           "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
           "created_at": "2026-12-19T10:07:18Z",
           "topics": []
         },
         {
-          "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-          "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-          "stargazers_count": 1930,
-          "language": "Python",
-          "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-          "created_at": "2026-12-17T18:51:24Z",
-          "topics": [
-            "ai-futa-generator",
-            "ai-futanari-generator",
-            "ai-girl",
-            "ai-waifu",
-            "aigirl",
-            "anime-downloader",
-            "anime-streaming",
-            "anime-tv",
-            "chatbots",
-            "desnude-ia",
-            "free-video-generator",
-            "gogoanime",
-            "hanime-api",
-            "manga",
-            "mangareader",
-            "qwen-uncensored",
-            "rule34",
-            "rule34xxx",
-            "uncensored-ai-chat",
-            "xxx"
-          ]
-        },
-        {
           "full_name": "Sudhendra/pretrain-index",
           "html_url": "https://github.com/Sudhendra/pretrain-index",
-          "stargazers_count": 1785,
+          "stargazers_count": 1802,
           "language": "TypeScript",
           "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "created_at": "2026-12-19T21:14:14Z",
@@ -137,6 +113,25 @@
             "mcp-server",
             "multimodal",
             "pretraining"
+          ]
+        },
+        {
+          "full_name": "vunokfertoas/codex-jailbreak",
+          "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
+          "stargazers_count": 1569,
+          "language": "Python",
+          "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+          "created_at": "2026-12-21T22:18:06Z",
+          "topics": [
+            "ai-jailbreak",
+            "codex",
+            "codex-cli",
+            "codex-jailbreak",
+            "jailbreak",
+            "llm-security",
+            "openai-codex",
+            "prompt-injection",
+            "system-prompt"
           ]
         }
       ]
@@ -147,7 +142,7 @@
         {
           "full_name": "21ar/open-ui",
           "html_url": "https://github.com/21ar/open-ui",
-          "stargazers_count": 3949,
+          "stargazers_count": 4426,
           "language": "Python",
           "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
           "created_at": "2026-12-21T06:15:06Z",
@@ -156,9 +151,9 @@
         {
           "full_name": "Bndrwe/bob",
           "html_url": "https://github.com/Bndrwe/bob",
-          "stargazers_count": 3659,
+          "stargazers_count": 3981,
           "language": "Python",
-          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
           "created_at": "2026-12-18T20:56:48Z",
           "topics": [
             "3d",
@@ -176,7 +171,7 @@
         {
           "full_name": "Taichu-AI/ZDTaichu5.1-4B",
           "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "stargazers_count": 2519,
+          "stargazers_count": 2529,
           "language": "Python",
           "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
           "created_at": "2026-12-18T15:11:56Z",
@@ -185,40 +180,29 @@
         {
           "full_name": "khanhduytran0/3uFPSync",
           "html_url": "https://github.com/khanhduytran0/3uFPSync",
-          "stargazers_count": 2126,
+          "stargazers_count": 2171,
           "language": "Python",
           "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
           "created_at": "2026-12-19T10:07:18Z",
           "topics": []
         },
         {
-          "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-          "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-          "stargazers_count": 1930,
+          "full_name": "vunokfertoas/codex-jailbreak",
+          "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
+          "stargazers_count": 1569,
           "language": "Python",
-          "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-          "created_at": "2026-12-17T18:51:24Z",
+          "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+          "created_at": "2026-12-21T22:18:06Z",
           "topics": [
-            "ai-futa-generator",
-            "ai-futanari-generator",
-            "ai-girl",
-            "ai-waifu",
-            "aigirl",
-            "anime-downloader",
-            "anime-streaming",
-            "anime-tv",
-            "chatbots",
-            "desnude-ia",
-            "free-video-generator",
-            "gogoanime",
-            "hanime-api",
-            "manga",
-            "mangareader",
-            "qwen-uncensored",
-            "rule34",
-            "rule34xxx",
-            "uncensored-ai-chat",
-            "xxx"
+            "ai-jailbreak",
+            "codex",
+            "codex-cli",
+            "codex-jailbreak",
+            "jailbreak",
+            "llm-security",
+            "openai-codex",
+            "prompt-injection",
+            "system-prompt"
           ]
         }
       ]
@@ -229,7 +213,7 @@
         {
           "full_name": "Sudhendra/pretrain-index",
           "html_url": "https://github.com/Sudhendra/pretrain-index",
-          "stargazers_count": 1785,
+          "stargazers_count": 1802,
           "language": "TypeScript",
           "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "created_at": "2026-12-19T21:14:14Z",
@@ -247,9 +231,54 @@
           ]
         },
         {
+          "full_name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+          "html_url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+          "stargazers_count": 1528,
+          "language": "TypeScript",
+          "description": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deployment. 企业级 FDE 落地、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+          "created_at": "2026-12-22T09:24:35Z",
+          "topics": [
+            "agent-collaboration",
+            "agent-harness",
+            "agent-orchestration",
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "deepseek-harness",
+            "desktop-agent",
+            "edge-ai",
+            "enterprise-ai",
+            "fde",
+            "forward-deployed-engineering",
+            "group-chat",
+            "human-in-the-loop",
+            "mcp",
+            "multi-agent",
+            "on-premises",
+            "plugin-marketplace",
+            "sop",
+            "workflow-automation"
+          ]
+        },
+        {
+          "full_name": "ichioda/captain",
+          "html_url": "https://github.com/ichioda/captain",
+          "stargazers_count": 552,
+          "language": "TypeScript",
+          "description": "Full feature multi-service captcha solver",
+          "created_at": "2026-12-19T18:49:05Z",
+          "topics": [
+            "captcha",
+            "computer-vision",
+            "decision-model",
+            "scraping",
+            "solver"
+          ]
+        },
+        {
           "full_name": "3merillon/mote",
           "html_url": "https://github.com/3merillon/mote",
-          "stargazers_count": 374,
+          "stargazers_count": 395,
           "language": "TypeScript",
           "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
           "created_at": "2026-12-19T16:39:24Z",
@@ -263,24 +292,9 @@
           ]
         },
         {
-          "full_name": "vharness/veriDSH",
-          "html_url": "https://github.com/vharness/veriDSH",
-          "stargazers_count": 299,
-          "language": "TypeScript",
-          "description": "Formally Verified DeepSeek Harness",
-          "created_at": "2026-12-17T07:39:41Z",
-          "topics": [
-            "agent",
-            "agent-harness",
-            "deepseek-harness",
-            "deepseek-harness-plugin",
-            "formal-verification"
-          ]
-        },
-        {
           "full_name": "nyosegawa/muse-talk",
           "html_url": "https://github.com/nyosegawa/muse-talk",
-          "stargazers_count": 277,
+          "stargazers_count": 337,
           "language": "TypeScript",
           "description": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)",
           "created_at": "2026-12-22T10:28:22Z",
@@ -294,21 +308,6 @@
             "text-to-speech",
             "voice-chat"
           ]
-        },
-        {
-          "full_name": "ichioda/captain",
-          "html_url": "https://github.com/ichioda/captain",
-          "stargazers_count": 275,
-          "language": "TypeScript",
-          "description": "Full feature multi-service captcha solver",
-          "created_at": "2026-12-19T18:49:05Z",
-          "topics": [
-            "captcha",
-            "computer-vision",
-            "decision-model",
-            "scraping",
-            "solver"
-          ]
         }
       ]
     },
@@ -316,20 +315,20 @@
       "title": "JavaScript",
       "repos": [
         {
-          "full_name": "jd-opensource/AnyDive",
-          "html_url": "https://github.com/jd-opensource/AnyDive",
-          "stargazers_count": 653,
+          "full_name": "BreadJS/elnino",
+          "html_url": "https://github.com/BreadJS/elnino",
+          "stargazers_count": 910,
           "language": "JavaScript",
-          "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-          "created_at": "2026-12-17T05:47:05Z",
+          "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+          "created_at": "2026-12-19T22:02:52Z",
           "topics": []
         },
         {
           "full_name": "taehnkim/webxtract",
           "html_url": "https://github.com/taehnkim/webxtract",
-          "stargazers_count": 622,
+          "stargazers_count": 886,
           "language": "JavaScript",
-          "description": null,
+          "description": "99KB ML model for extracting fields from HTML",
           "created_at": "2026-12-21T00:55:36Z",
           "topics": [
             "html",
@@ -338,47 +337,51 @@
           ]
         },
         {
-          "full_name": "BreadJS/elnino",
-          "html_url": "https://github.com/BreadJS/elnino",
-          "stargazers_count": 508,
+          "full_name": "Return7-T/hd2d-world-builder",
+          "html_url": "https://github.com/Return7-T/hd2d-world-builder",
+          "stargazers_count": 395,
           "language": "JavaScript",
-          "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
-          "created_at": "2026-12-19T22:02:52Z",
+          "description": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
+          "created_at": "2026-12-20T22:22:49Z",
           "topics": []
         },
         {
-          "full_name": "kevintngo/handcraft",
-          "html_url": "https://github.com/kevintngo/handcraft",
-          "stargazers_count": 471,
+          "full_name": "e2sy/arcode-opensource",
+          "html_url": "https://github.com/e2sy/arcode-opensource",
+          "stargazers_count": 312,
           "language": "JavaScript",
-          "description": "64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.",
-          "created_at": "2026-12-17T00:15:42Z",
-          "topics": []
-        },
-        {
-          "full_name": "AryaBandhu/jiwa",
-          "html_url": "https://github.com/AryaBandhu/jiwa",
-          "stargazers_count": 470,
-          "language": "JavaScript",
-          "description": "Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.",
-          "created_at": "2026-12-17T15:25:17Z",
+          "description": "Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial.",
+          "created_at": "2026-12-21T05:03:00Z",
           "topics": [
-            "accessibility",
-            "ai-agent",
-            "computer-use",
-            "desktop-automation",
+            "ai-coding",
+            "arcode",
+            "desktop-app",
+            "developer-tools",
             "electron",
-            "gemini-live",
-            "hands-free",
-            "hindi",
-            "hinglish",
-            "jiwa",
-            "macos",
-            "openai",
-            "skydive-alternative",
-            "voice-assistant",
-            "voice-control",
+            "mit-license",
+            "open-source",
+            "opencode",
             "windows"
+          ]
+        },
+        {
+          "full_name": "nekt0/free-trading-apis",
+          "html_url": "https://github.com/nekt0/free-trading-apis",
+          "stargazers_count": 309,
+          "language": "JavaScript",
+          "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
+          "created_at": "2026-12-18T16:54:16Z",
+          "topics": [
+            "api",
+            "backtesting",
+            "bitcoin",
+            "crypto",
+            "defi",
+            "market-data",
+            "mcp-server",
+            "order-book",
+            "trading",
+            "trading-api"
           ]
         }
       ]
@@ -387,18 +390,9 @@
       "title": "Rust",
       "repos": [
         {
-          "full_name": "anthropics/rattle",
-          "html_url": "https://github.com/anthropics/rattle",
-          "stargazers_count": 32694,
-          "language": "Rust",
-          "description": null,
-          "created_at": "2026-12-17T15:10:54Z",
-          "topics": []
-        },
-        {
           "full_name": "qybaihe/skyphone",
           "html_url": "https://github.com/qybaihe/skyphone",
-          "stargazers_count": 1045,
+          "stargazers_count": 1130,
           "language": "Rust",
           "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
           "created_at": "2026-12-20T16:38:28Z",
@@ -423,7 +417,7 @@
         {
           "full_name": "Sujalx77/Rustyrar",
           "html_url": "https://github.com/Sujalx77/Rustyrar",
-          "stargazers_count": 680,
+          "stargazers_count": 866,
           "language": "Rust",
           "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
           "created_at": "2026-12-20T07:32:49Z",
@@ -440,7 +434,7 @@
         {
           "full_name": "erfanzar/inferrax",
           "html_url": "https://github.com/erfanzar/inferrax",
-          "stargazers_count": 535,
+          "stargazers_count": 755,
           "language": "Rust",
           "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
           "created_at": "2026-12-22T23:17:36Z",
@@ -459,9 +453,30 @@
           ]
         },
         {
+          "full_name": "ehmo/imsg",
+          "html_url": "https://github.com/ehmo/imsg",
+          "stargazers_count": 466,
+          "language": "Rust",
+          "description": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)",
+          "created_at": "2026-12-20T06:51:36Z",
+          "topics": [
+            "apns",
+            "apple",
+            "cli",
+            "cloudkit",
+            "cryptography",
+            "icloud",
+            "imessage",
+            "pq3",
+            "protocol",
+            "reverse-engineering",
+            "rust"
+          ]
+        },
+        {
           "full_name": "storytold/boxcraft",
           "html_url": "https://github.com/storytold/boxcraft",
-          "stargazers_count": 369,
+          "stargazers_count": 466,
           "language": "Rust",
           "description": "A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.",
           "created_at": "2026-12-19T03:41:04Z",
@@ -473,48 +488,18 @@
       "title": "Go",
       "repos": [
         {
-          "full_name": "web-casa/divemakeup",
-          "html_url": "https://github.com/web-casa/divemakeup",
-          "stargazers_count": 1408,
+          "full_name": "yetone/alma",
+          "html_url": "https://github.com/yetone/alma",
+          "stargazers_count": 3408,
           "language": "Go",
-          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-          "created_at": "2026-12-17T04:27:51Z",
-          "topics": [
-            "ai-agent",
-            "byok",
-            "computer-use",
-            "computer-use-agent",
-            "desktop-agent",
-            "desktop-automation",
-            "gemini-live",
-            "linux",
-            "macos",
-            "mcp",
-            "mcp-server",
-            "mygo",
-            "ollama",
-            "openai-skydive",
-            "realtime-ai",
-            "skydive",
-            "skydive-alternative",
-            "voice-assistant",
-            "voice-control",
-            "windows"
-          ]
-        },
-        {
-          "full_name": "Reukix/Reloc2",
-          "html_url": "https://github.com/Reukix/Reloc2",
-          "stargazers_count": 500,
-          "language": "Go",
-          "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-          "created_at": "2026-12-22T21:23:53Z",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "created_at": "2026-12-24T12:09:19Z",
           "topics": []
         },
         {
           "full_name": "imetn/homelab-os",
           "html_url": "https://github.com/imetn/homelab-os",
-          "stargazers_count": 361,
+          "stargazers_count": 625,
           "language": "Go",
           "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
           "created_at": "2026-12-23T07:48:23Z",
@@ -527,9 +512,18 @@
           ]
         },
         {
+          "full_name": "Reukix/Reloc2",
+          "html_url": "https://github.com/Reukix/Reloc2",
+          "stargazers_count": 622,
+          "language": "Go",
+          "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+          "created_at": "2026-12-22T21:23:53Z",
+          "topics": []
+        },
+        {
           "full_name": "taisuii/cve-2026-114015-capture",
           "html_url": "https://github.com/taisuii/cve-2026-114015-capture",
-          "stargazers_count": 247,
+          "stargazers_count": 358,
           "language": "Go",
           "description": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
           "created_at": "2026-12-23T14:12:31Z",
@@ -545,20 +539,33 @@
           ]
         },
         {
-          "full_name": "manifold-security/chicane",
-          "html_url": "https://github.com/manifold-security/chicane",
-          "stargazers_count": 233,
+          "full_name": "WhiteBr1ck/MyPlayerGO",
+          "html_url": "https://github.com/WhiteBr1ck/MyPlayerGO",
+          "stargazers_count": 272,
           "language": "Go",
-          "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-          "created_at": "2026-12-17T10:51:39Z",
+          "description": "Desktop media player & poster-wall library for Windows and macOS, built on mpv. SMB / WebDAV / NFS / SFTP / FTP / Jellyfin / Emby / Plex, Dolby Vision FEL, Blu-ray menus, HDR tone mapping. 开箱即用的桌面播放器与海报墙媒体库，支持双层杜比、蓝光原盘菜单。",
+          "created_at": "2026-12-18T14:43:33Z",
           "topics": [
-            "agents",
-            "deception",
-            "envoy",
-            "ext-proc",
-            "honeypot",
-            "proxy",
-            "security"
+            "bluray",
+            "dolby-vision",
+            "emby",
+            "golang",
+            "hdr",
+            "home-theater",
+            "iptv",
+            "jellyfin",
+            "libplacebo",
+            "macos",
+            "media-library",
+            "media-player",
+            "mpv",
+            "nas",
+            "plex",
+            "smb",
+            "subtitles",
+            "video-player",
+            "webdav",
+            "windows"
           ]
         }
       ]
@@ -571,15 +578,11 @@
     },
     {
       "name": "ai-agents",
-      "count": 4
+      "count": 5
     },
     {
-      "name": "ai-agent",
+      "name": "rust",
       "count": 4
-    },
-    {
-      "name": "agents",
-      "count": 3
     },
     {
       "name": "llm",
@@ -590,11 +593,11 @@
       "count": 3
     },
     {
-      "name": "computer-use",
+      "name": "codex",
       "count": 3
     },
     {
-      "name": "voice-control",
+      "name": "desktop-app",
       "count": 3
     },
     {
@@ -602,15 +605,19 @@
       "count": 3
     },
     {
-      "name": "rust",
-      "count": 3
-    },
-    {
       "name": "3d",
       "count": 2
     },
     {
+      "name": "agents",
+      "count": 2
+    },
+    {
       "name": "cad",
+      "count": 2
+    },
+    {
+      "name": "llm-tools",
       "count": 2
     }
   ]
