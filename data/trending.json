@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 11:19 UTC",
+  "generated_at": "2026-12-26 10:48 UTC",
   "window_days": 7,
   "min_stars": 50,
   "sections": [
@@ -9,87 +9,52 @@
         {
           "full_name": "the-shop/mitnc",
           "html_url": "https://github.com/the-shop/mitnc",
-          "stargazers_count": 24488,
+          "stargazers_count": 24914,
           "language": null,
           "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "created_at": "2026-12-19T13:24:49Z",
           "topics": []
         },
         {
-          "full_name": "21ar/open-ui",
-          "html_url": "https://github.com/21ar/open-ui",
-          "stargazers_count": 4426,
-          "language": "Python",
-          "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-          "created_at": "2026-12-21T06:15:06Z",
-          "topics": []
-        },
-        {
-          "full_name": "Bndrwe/bob",
-          "html_url": "https://github.com/Bndrwe/bob",
-          "stargazers_count": 3981,
-          "language": "Python",
-          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-          "created_at": "2026-12-18T20:56:48Z",
-          "topics": [
-            "3d",
-            "agents",
-            "ai-agents",
-            "cad",
-            "llm-tools",
-            "mcp",
-            "path-tracing",
-            "rattle",
-            "render",
-            "rendering"
-          ]
-        },
-        {
           "full_name": "yetone/alma",
           "html_url": "https://github.com/yetone/alma",
-          "stargazers_count": 3408,
+          "stargazers_count": 5690,
           "language": "Go",
           "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "created_at": "2026-12-24T12:09:19Z",
           "topics": []
         },
         {
+          "full_name": "21ar/open-ui",
+          "html_url": "https://github.com/21ar/open-ui",
+          "stargazers_count": 4794,
+          "language": "Python",
+          "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+          "created_at": "2026-12-21T06:15:06Z",
+          "topics": []
+        },
+        {
+          "full_name": "fursonek/smooth",
+          "html_url": "https://github.com/fursonek/smooth",
+          "stargazers_count": 4353,
+          "language": "Rust",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "created_at": "2026-12-24T22:29:12Z",
+          "topics": []
+        },
+        {
           "full_name": "PycKamil/skyfall",
           "html_url": "https://github.com/PycKamil/skyfall",
-          "stargazers_count": 2819,
+          "stargazers_count": 2996,
           "language": "Swift",
           "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
           "created_at": "2026-12-19T22:45:06Z",
           "topics": []
         },
         {
-          "full_name": "Taichu-AI/ZDTaichu5.1-4B",
-          "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "stargazers_count": 2529,
-          "language": "Python",
-          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-          "created_at": "2026-12-18T15:11:56Z",
-          "topics": []
-        },
-        {
-          "full_name": "cvhris144/uncensored-ai-photo-video-generators",
-          "html_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-          "stargazers_count": 2317,
-          "language": null,
-          "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-          "created_at": "2026-12-24T08:25:57Z",
-          "topics": [
-            "ai-chatbot",
-            "ai-girlfriend",
-            "ai-girlfriend-chatbot",
-            "chatbots",
-            "uncensored-ai-image-video-generator"
-          ]
-        },
-        {
           "full_name": "khanhduytran0/3uFPSync",
           "html_url": "https://github.com/khanhduytran0/3uFPSync",
-          "stargazers_count": 2171,
+          "stargazers_count": 2193,
           "language": "Python",
           "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
           "created_at": "2026-12-19T10:07:18Z",
@@ -98,7 +63,7 @@
         {
           "full_name": "Sudhendra/pretrain-index",
           "html_url": "https://github.com/Sudhendra/pretrain-index",
-          "stargazers_count": 1802,
+          "stargazers_count": 1811,
           "language": "TypeScript",
           "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "created_at": "2026-12-19T21:14:14Z",
@@ -116,9 +81,23 @@
           ]
         },
         {
+          "full_name": "RitOnchain/opentick",
+          "html_url": "https://github.com/RitOnchain/opentick",
+          "stargazers_count": 1677,
+          "language": "HTML",
+          "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+          "created_at": "2026-12-19T18:23:00Z",
+          "topics": [
+            "anthropic",
+            "rattle",
+            "self-hosted",
+            "tradingview-alternative"
+          ]
+        },
+        {
           "full_name": "vunokfertoas/codex-jailbreak",
           "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
-          "stargazers_count": 1569,
+          "stargazers_count": 1586,
           "language": "Python",
           "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
           "created_at": "2026-12-21T22:18:06Z",
@@ -133,6 +112,15 @@
             "prompt-injection",
             "system-prompt"
           ]
+        },
+        {
+          "full_name": "anomalyco/bloodshot",
+          "html_url": "https://github.com/anomalyco/bloodshot",
+          "stargazers_count": 1293,
+          "language": "C",
+          "description": "A code-first film studio written in Blood",
+          "created_at": "2026-12-25T22:13:37Z",
+          "topics": []
         }
       ]
     },
@@ -142,45 +130,16 @@
         {
           "full_name": "21ar/open-ui",
           "html_url": "https://github.com/21ar/open-ui",
-          "stargazers_count": 4426,
+          "stargazers_count": 4794,
           "language": "Python",
           "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
           "created_at": "2026-12-21T06:15:06Z",
           "topics": []
         },
         {
-          "full_name": "Bndrwe/bob",
-          "html_url": "https://github.com/Bndrwe/bob",
-          "stargazers_count": 3981,
-          "language": "Python",
-          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-          "created_at": "2026-12-18T20:56:48Z",
-          "topics": [
-            "3d",
-            "agents",
-            "ai-agents",
-            "cad",
-            "llm-tools",
-            "mcp",
-            "path-tracing",
-            "rattle",
-            "render",
-            "rendering"
-          ]
-        },
-        {
-          "full_name": "Taichu-AI/ZDTaichu5.1-4B",
-          "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "stargazers_count": 2529,
-          "language": "Python",
-          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-          "created_at": "2026-12-18T15:11:56Z",
-          "topics": []
-        },
-        {
           "full_name": "khanhduytran0/3uFPSync",
           "html_url": "https://github.com/khanhduytran0/3uFPSync",
-          "stargazers_count": 2171,
+          "stargazers_count": 2193,
           "language": "Python",
           "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
           "created_at": "2026-12-19T10:07:18Z",
@@ -189,7 +148,7 @@
         {
           "full_name": "vunokfertoas/codex-jailbreak",
           "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
-          "stargazers_count": 1569,
+          "stargazers_count": 1586,
           "language": "Python",
           "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
           "created_at": "2026-12-21T22:18:06Z",
@@ -203,6 +162,41 @@
             "openai-codex",
             "prompt-injection",
             "system-prompt"
+          ]
+        },
+        {
+          "full_name": "adaptyteam/paywall-expert",
+          "html_url": "https://github.com/adaptyteam/paywall-expert",
+          "stargazers_count": 1209,
+          "language": "Python",
+          "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+          "created_at": "2026-12-24T01:17:11Z",
+          "topics": [
+            "claude-code",
+            "claude-skills",
+            "paywall",
+            "pricing",
+            "subscriptions"
+          ]
+        },
+        {
+          "full_name": "khang99kl/ai-pentest",
+          "html_url": "https://github.com/khang99kl/ai-pentest",
+          "stargazers_count": 1193,
+          "language": "Python",
+          "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+          "created_at": "2026-12-22T00:14:01Z",
+          "topics": [
+            "ai-pentest",
+            "ai-security",
+            "cli",
+            "owasp",
+            "penetration-testing",
+            "python",
+            "security-audit",
+            "security-tools",
+            "vulnerability-scanner",
+            "web-security"
           ]
         }
       ]
@@ -213,7 +207,7 @@
         {
           "full_name": "Sudhendra/pretrain-index",
           "html_url": "https://github.com/Sudhendra/pretrain-index",
-          "stargazers_count": 1802,
+          "stargazers_count": 1811,
           "language": "TypeScript",
           "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "created_at": "2026-12-19T21:14:14Z",
@@ -231,39 +225,9 @@
           ]
         },
         {
-          "full_name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-          "html_url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-          "stargazers_count": 1528,
-          "language": "TypeScript",
-          "description": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deployment. 企业级 FDE 落地、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
-          "created_at": "2026-12-22T09:24:35Z",
-          "topics": [
-            "agent-collaboration",
-            "agent-harness",
-            "agent-orchestration",
-            "ai-agents",
-            "claude-code",
-            "codex",
-            "deepseek-harness",
-            "desktop-agent",
-            "edge-ai",
-            "enterprise-ai",
-            "fde",
-            "forward-deployed-engineering",
-            "group-chat",
-            "human-in-the-loop",
-            "mcp",
-            "multi-agent",
-            "on-premises",
-            "plugin-marketplace",
-            "sop",
-            "workflow-automation"
-          ]
-        },
-        {
           "full_name": "ichioda/captain",
           "html_url": "https://github.com/ichioda/captain",
-          "stargazers_count": 552,
+          "stargazers_count": 566,
           "language": "TypeScript",
           "description": "Full feature multi-service captcha solver",
           "created_at": "2026-12-19T18:49:05Z",
@@ -278,7 +242,7 @@
         {
           "full_name": "3merillon/mote",
           "html_url": "https://github.com/3merillon/mote",
-          "stargazers_count": 395,
+          "stargazers_count": 406,
           "language": "TypeScript",
           "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
           "created_at": "2026-12-19T16:39:24Z",
@@ -294,7 +258,7 @@
         {
           "full_name": "nyosegawa/muse-talk",
           "html_url": "https://github.com/nyosegawa/muse-talk",
-          "stargazers_count": 337,
+          "stargazers_count": 395,
           "language": "TypeScript",
           "description": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)",
           "created_at": "2026-12-22T10:28:22Z",
@@ -308,6 +272,34 @@
             "text-to-speech",
             "voice-chat"
           ]
+        },
+        {
+          "full_name": "erkamyaman/blood-native",
+          "html_url": "https://github.com/erkamyaman/blood-native",
+          "stargazers_count": 316,
+          "language": "TypeScript",
+          "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+          "created_at": "2026-12-24T00:31:03Z",
+          "topics": [
+            "android",
+            "app-framework",
+            "blood",
+            "blood-lang",
+            "cli",
+            "cross-platform",
+            "elm-architecture",
+            "expo",
+            "fabric",
+            "ios",
+            "mobile",
+            "mobile-development",
+            "native",
+            "native-apps",
+            "programming-language",
+            "react-native",
+            "typescript",
+            "webassembly"
+          ]
         }
       ]
     },
@@ -317,16 +309,36 @@
         {
           "full_name": "BreadJS/elnino",
           "html_url": "https://github.com/BreadJS/elnino",
-          "stargazers_count": 910,
+          "stargazers_count": 1181,
           "language": "JavaScript",
-          "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+          "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
           "created_at": "2026-12-19T22:02:52Z",
           "topics": []
         },
         {
+          "full_name": "context-dot-dev/blood-browser",
+          "html_url": "https://github.com/context-dot-dev/blood-browser",
+          "stargazers_count": 1014,
+          "language": "JavaScript",
+          "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+          "created_at": "2026-12-25T22:36:33Z",
+          "topics": [
+            "automation",
+            "blood",
+            "browser",
+            "cdp",
+            "headless-browser",
+            "mcp",
+            "playwright",
+            "puppeteer",
+            "selenium",
+            "web-scraping"
+          ]
+        },
+        {
           "full_name": "taehnkim/webxtract",
           "html_url": "https://github.com/taehnkim/webxtract",
-          "stargazers_count": 886,
+          "stargazers_count": 950,
           "language": "JavaScript",
           "description": "99KB ML model for extracting fields from HTML",
           "created_at": "2026-12-21T00:55:36Z",
@@ -339,49 +351,40 @@
         {
           "full_name": "Return7-T/hd2d-world-builder",
           "html_url": "https://github.com/Return7-T/hd2d-world-builder",
-          "stargazers_count": 395,
+          "stargazers_count": 440,
           "language": "JavaScript",
           "description": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
           "created_at": "2026-12-20T22:22:49Z",
           "topics": []
         },
         {
-          "full_name": "e2sy/arcode-opensource",
-          "html_url": "https://github.com/e2sy/arcode-opensource",
-          "stargazers_count": 312,
+          "full_name": "cscsearching/ai-api-price-calculator",
+          "html_url": "https://github.com/cscsearching/ai-api-price-calculator",
+          "stargazers_count": 340,
           "language": "JavaScript",
-          "description": "Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial.",
-          "created_at": "2026-12-21T05:03:00Z",
+          "description": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
+          "created_at": "2026-12-22T17:31:02Z",
           "topics": [
-            "ai-coding",
-            "arcode",
-            "desktop-app",
-            "developer-tools",
-            "electron",
-            "mit-license",
-            "open-source",
-            "opencode",
-            "windows"
-          ]
-        },
-        {
-          "full_name": "nekt0/free-trading-apis",
-          "html_url": "https://github.com/nekt0/free-trading-apis",
-          "stargazers_count": 309,
-          "language": "JavaScript",
-          "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
-          "created_at": "2026-12-18T16:54:16Z",
-          "topics": [
-            "api",
-            "backtesting",
-            "bitcoin",
-            "crypto",
-            "defi",
-            "market-data",
-            "mcp-server",
-            "order-book",
-            "trading",
-            "trading-api"
+            "ai-api",
+            "api-price-comparison",
+            "api-pricing",
+            "api-proxy",
+            "api-ranking",
+            "api-relay",
+            "claude",
+            "claude-api",
+            "claude-code",
+            "codex",
+            "cost-calculator",
+            "deepseek",
+            "gemini",
+            "gpt",
+            "llm",
+            "llm-pricing",
+            "openai",
+            "openai-api",
+            "ranking",
+            "token-cost"
           ]
         }
       ]
@@ -390,9 +393,18 @@
       "title": "Rust",
       "repos": [
         {
+          "full_name": "fursonek/smooth",
+          "html_url": "https://github.com/fursonek/smooth",
+          "stargazers_count": 4354,
+          "language": "Rust",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "created_at": "2026-12-24T22:29:12Z",
+          "topics": []
+        },
+        {
           "full_name": "qybaihe/skyphone",
           "html_url": "https://github.com/qybaihe/skyphone",
-          "stargazers_count": 1130,
+          "stargazers_count": 1186,
           "language": "Rust",
           "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
           "created_at": "2026-12-20T16:38:28Z",
@@ -417,7 +429,7 @@
         {
           "full_name": "Sujalx77/Rustyrar",
           "html_url": "https://github.com/Sujalx77/Rustyrar",
-          "stargazers_count": 866,
+          "stargazers_count": 954,
           "language": "Rust",
           "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
           "created_at": "2026-12-20T07:32:49Z",
@@ -434,7 +446,7 @@
         {
           "full_name": "erfanzar/inferrax",
           "html_url": "https://github.com/erfanzar/inferrax",
-          "stargazers_count": 755,
+          "stargazers_count": 816,
           "language": "Rust",
           "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
           "created_at": "2026-12-22T23:17:36Z",
@@ -455,7 +467,7 @@
         {
           "full_name": "ehmo/imsg",
           "html_url": "https://github.com/ehmo/imsg",
-          "stargazers_count": 466,
+          "stargazers_count": 520,
           "language": "Rust",
           "description": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)",
           "created_at": "2026-12-20T06:51:36Z",
@@ -472,15 +484,6 @@
             "reverse-engineering",
             "rust"
           ]
-        },
-        {
-          "full_name": "storytold/boxcraft",
-          "html_url": "https://github.com/storytold/boxcraft",
-          "stargazers_count": 466,
-          "language": "Rust",
-          "description": "A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.",
-          "created_at": "2026-12-19T03:41:04Z",
-          "topics": []
         }
       ]
     },
@@ -490,7 +493,7 @@
         {
           "full_name": "yetone/alma",
           "html_url": "https://github.com/yetone/alma",
-          "stargazers_count": 3408,
+          "stargazers_count": 5690,
           "language": "Go",
           "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "created_at": "2026-12-24T12:09:19Z",
@@ -499,7 +502,7 @@
         {
           "full_name": "imetn/homelab-os",
           "html_url": "https://github.com/imetn/homelab-os",
-          "stargazers_count": 625,
+          "stargazers_count": 736,
           "language": "Go",
           "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
           "created_at": "2026-12-23T07:48:23Z",
@@ -514,7 +517,7 @@
         {
           "full_name": "Reukix/Reloc2",
           "html_url": "https://github.com/Reukix/Reloc2",
-          "stargazers_count": 622,
+          "stargazers_count": 666,
           "language": "Go",
           "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
           "created_at": "2026-12-22T21:23:53Z",
@@ -523,7 +526,7 @@
         {
           "full_name": "taisuii/cve-2026-114015-capture",
           "html_url": "https://github.com/taisuii/cve-2026-114015-capture",
-          "stargazers_count": 358,
+          "stargazers_count": 375,
           "language": "Go",
           "description": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
           "created_at": "2026-12-23T14:12:31Z",
@@ -539,33 +542,23 @@
           ]
         },
         {
-          "full_name": "WhiteBr1ck/MyPlayerGO",
-          "html_url": "https://github.com/WhiteBr1ck/MyPlayerGO",
-          "stargazers_count": 272,
+          "full_name": "boracomet/gocker",
+          "html_url": "https://github.com/boracomet/gocker",
+          "stargazers_count": 235,
           "language": "Go",
-          "description": "Desktop media player & poster-wall library for Windows and macOS, built on mpv. SMB / WebDAV / NFS / SFTP / FTP / Jellyfin / Emby / Plex, Dolby Vision FEL, Blu-ray menus, HDR tone mapping. 开箱即用的桌面播放器与海报墙媒体库，支持双层杜比、蓝光原盘菜单。",
-          "created_at": "2026-12-18T14:43:33Z",
+          "description": "Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD.",
+          "created_at": "2026-12-22T18:00:55Z",
           "topics": [
-            "bluray",
-            "dolby-vision",
-            "emby",
-            "golang",
-            "hdr",
-            "home-theater",
-            "iptv",
-            "jellyfin",
-            "libplacebo",
-            "macos",
-            "media-library",
-            "media-player",
-            "mpv",
-            "nas",
-            "plex",
-            "smb",
-            "subtitles",
-            "video-player",
-            "webdav",
-            "windows"
+            "coolify-alternative",
+            "deployment",
+            "devops",
+            "docker",
+            "dokploy-alternative",
+            "go",
+            "homelab",
+            "paas",
+            "self-hosted",
+            "wireguard"
           ]
         }
       ]
@@ -573,23 +566,23 @@
   ],
   "topics": [
     {
-      "name": "mcp",
-      "count": 6
+      "name": "llm",
+      "count": 4
     },
     {
-      "name": "ai-agents",
-      "count": 5
+      "name": "mcp",
+      "count": 4
+    },
+    {
+      "name": "cli",
+      "count": 4
     },
     {
       "name": "rust",
       "count": 4
     },
     {
-      "name": "llm",
-      "count": 3
-    },
-    {
-      "name": "mcp-server",
+      "name": "self-hosted",
       "count": 3
     },
     {
@@ -597,27 +590,27 @@
       "count": 3
     },
     {
-      "name": "desktop-app",
-      "count": 3
-    },
-    {
-      "name": "windows",
-      "count": 3
-    },
-    {
-      "name": "3d",
+      "name": "ai-agents",
       "count": 2
     },
     {
-      "name": "agents",
+      "name": "cloudflare-pages",
       "count": 2
     },
     {
-      "name": "cad",
+      "name": "foundation-models",
       "count": 2
     },
     {
-      "name": "llm-tools",
+      "name": "knowledge-base",
+      "count": 2
+    },
+    {
+      "name": "machine-learning",
+      "count": 2
+    },
+    {
+      "name": "mcp-server",
       "count": 2
     }
   ]
